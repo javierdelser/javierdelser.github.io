@@ -117,24 +117,14 @@ Its goals are to **develop knowledge** in applied mathematics, AI, statistics an
 
 ### <a id="jrl-a2i-joint-research-lab"></a><i class="fa-solid fa-diagram-project"></i> JRL-A2I · Joint Research Lab in Applied Artificial Intelligence
 
-<div class="text-center mb-2">
-  <a href="https://www.jrl-a2i.science/" target="_blank"><img class="logo-light img-fluid" src="{{ '/assets/img/logos/jrl-a2i.png' | relative_url }}" alt="JRL-A2I" style="max-height: 90px"><img class="logo-dark img-fluid" src="{{ '/assets/img/logos/jrl-a2i_white.png' | relative_url }}" alt="JRL-A2I" style="max-height: 90px"></a>
-</div>
-
 <p>The <a href="https://www.jrl-a2i.science/" target="_blank">JRL-A2I</a> is a joint initiative of <b>TECNALIA</b>, the <b>University of the Basque Country (EHU)</b> and the <b>Basque Center for Applied Mathematics (BCAM)</b>. It brings together experts in computer science, engineering, mathematics and social sciences to close the gap between academic AI research and industry, and it aims to become an international reference in applied AI research and a hub for talent. I am its <b>Scientific Director</b> and a member of its Steering Committee, together with David Pardo, Elisabete Aramendi and Eneko Agirre.</p>
 
 <div class="text-center mb-3">
-  <img src="{{ '/assets/img/team/jrl_a2i_research.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" style="max-width: 80%" alt="Research at the Joint Research Lab in Applied Artificial Intelligence">
-  <div class="caption">Image: <a href="https://www.jrl-a2i.science/research" target="_blank">JRL-A2I</a>.</div>
+  <img src="{{ '/assets/img/team/jrl_a2i_partners.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" style="max-width: 80%" alt="JRL-A2I logo at the centre, connected to the logos of TECNALIA, EHU and BCAM, with the Euskampus Fundazioa logo in a corner">
+  <div class="caption">The JRL-A2I connects TECNALIA, EHU and BCAM, with the support of Euskampus Fundazioa. Background illustration: <a href="https://blueavocado.org" target="_blank">Blue Avocado</a>.</div>
 </div>
 
 **Research lines:** physics-informed neural networks · natural language processing · multimodal data fusion · trustworthy AI, XAI, bias and ethics · open-set recognition and lifelong learning · computer vision · metaheuristic and Bayesian optimization · AutoML and meta-learning · uncertainty estimation · causal analysis · reinforcement learning · stream learning and concept drift · distributed AI (federated learning, edge AI).
-
-<style>
-  .logo-dark { display: none; }
-  html[data-theme="dark"] .logo-light { display: none; }
-  html[data-theme="dark"] .logo-dark { display: inline; }
-</style>
 
 ## <i class="fa-solid fa-user-graduate"></i> Doctoral supervision
 
