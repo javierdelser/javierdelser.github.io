@@ -178,6 +178,22 @@ international:
     lat: 51.8935
     lon: -8.4920
     topics: Explainable AI (XAI), open challenges and research directions in XAI
+  - name: Xin Yao
+    papers: 2
+    institution: Lingnan University (Hong Kong) and University of Birmingham (United Kingdom)
+    city: Hong Kong
+    country: Hong Kong SAR, China / United Kingdom
+    lat: 22.4108
+    lon: 113.9790
+    topics: Evolutionary computation for the design of general-purpose AI systems
+  - name: Bing Xue
+    papers: 2
+    institution: Victoria University of Wellington
+    city: Wellington
+    country: New Zealand
+    lat: -41.2901
+    lon: 174.7682
+    topics: Evolutionary computation for the design of general-purpose AI systems
   - name: Vincenzo Nava
     papers: 1
     institution: Politecnico di Torino
@@ -186,6 +202,14 @@ international:
     lat: 45.0625
     lon: 7.6625
     topics: Offshore renewable energy, uncertainty-aware motion prediction of floating structures
+  - name: Marcos López de Prado
+    papers: 1
+    institution: Cornell University (United States) and ADIA Lab (United Arab Emirates)
+    city: Ithaca, NY
+    country: United States / United Arab Emirates
+    lat: 42.4534
+    lon: -76.4735
+    topics: Responsible AI systems, auditability, accountability and governance
   - name: Piotr S. Maciąg
     papers: 1
     institution: Warsaw University of Technology

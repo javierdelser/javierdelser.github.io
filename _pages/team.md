@@ -60,8 +60,8 @@ The **[AI unit](https://scienceportal.tecnalia.com/p/en/organisations/ai)** is o
 <p class="text-center text-muted small">Figures from the <a href="https://scienceportal.tecnalia.com/p/en/organisations/ai" target="_blank">TECNALIA Science Portal</a> (November 2026).</p>
 
 <div class="text-center mb-3">
-  <img src="{{ '/assets/img/team/tecnalia_ai.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" style="max-width: 70%" alt="Artificial intelligence research at TECNALIA">
-  <div class="caption">Photo: TECNALIA.</div>
+  <img src="{{ '/assets/img/team/tecnalia_ai.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" style="max-width: 90%" alt="TECNALIA headquarters in Derio, a robotics demonstrator and an AI team at work">
+  <div class="caption">TECNALIA headquarters in Derio (Bizkaia), a robotics demonstrator and the AI team at work. Photos: TECNALIA and Interempresas.</div>
 </div>
 
 **Research areas**
@@ -93,8 +93,8 @@ The **Group on Applied Mathematical Modeling, Statistics, and Optimization ([MAT
 Its goals are to **develop knowledge** in applied mathematics, AI, statistics and scientific computing, to **transfer** this knowledge to industry and institutions for the benefit of society, and to **train new researchers** and attract and retain talent.
 
 <div class="text-center mb-3">
-  <img src="{{ '/assets/img/team/mathmode_research.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" style="max-width: 80%" alt="MATHMODE research lines: applied numerical methods for PDEs, applied artificial intelligence and applied statistics and optimization, built on scientific computing and applied to health, industry, energy and transportation">
-  <div class="caption">MATHMODE research lines. Image: <a href="https://www.mathmode.science/" target="_blank">MATHMODE</a>.</div>
+  <img src="{{ '/assets/img/team/mathmode_research.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" style="max-width: 80%" alt="MathMode logo over a mosaic of drawn portraits of current and former group members, with Irantzu Barrio, Inmaculada Arostegui, David Pardo and Javier Del Ser above the logo">
+  <div class="caption">MATHMODE members, current and former. Portraits and logo: <a href="https://www.mathmode.science/members" target="_blank">MATHMODE</a>.</div>
 </div>
 
 **Research areas**
@@ -314,14 +314,15 @@ Other international collaborators include Heye Zhang (Sun Yat-sen University), I
 Besides my colleagues at TECNALIA Core AI and [MATHMODE](#mathmode-upvehu) (see above), I work closely with:
 
 - **University of the Basque Country (EHU)**: Miren Nekane Bilbao, Jon Ander Rivera, Yoseba K. Penya and Aitziber Atutxa.
-- **BCAM and Ikerbasque**: Aritz Pérez, Carlos A. Coello Coello (also CINVESTAV-IPN, Mexico), Matteo Croci, Ana Fernández-Navamuel and Tomás Teijeiro.
-- **University of Granada**: Francisco Herrera, Daniel Molina, Salvador García and Isaac Triguero.
+- **BCAM and Ikerbasque**: Aritz Pérez, Matteo Croci, Ana Fernández-Navamuel and Tomás Teijeiro.
+- **University of Granada**: Francisco Herrera, Enrique Herrera-Viedma, Daniel Molina, Salvador García and Isaac Triguero.
 - **University of Alcalá**: Sancho Salcedo-Sanz and José A. Portilla-Figueras.
 - **Universidad Politécnica de Madrid (UPM)**: David Camacho and Carlos Casanova-Mateo.
-- **University of Navarra (TECNUN / CEIT)**: Pedro M. Crespo and Mikel Hernáez.
+- **CEIT and TECNUN – University of Navarra**: Pedro M. Crespo, Mikel Hernáez and Idoia Ochoa.
 - **University of Cantabria**: Andrés Iglesias, Akemi Gálvez and Farzad Hosseini.
 - **University of Málaga**: Antonio J. Nebro, José Manuel García-Nieto and Maciej Rybinski.
 - **University of Deusto**: Pablo García-Bringas, Juan J. Gude and Borja Sanz.
 - **Rey Juan Carlos University (URJC)**: Nicolás Rodríguez Uribe.
+- **VICOMTECH**: Thierry Etchegoyhen and David Ponce.
 - **Joint Research Centre (JRC), European Commission**: Emilia Gómez and David Fernández-Llorca.
 - **Other institutions**: Jesús L. Lobo (FAES Farma), Aitor Martínez-Seras (IDEKO) and Javier J. Sánchez-Medina (University of Las Palmas de Gran Canaria).

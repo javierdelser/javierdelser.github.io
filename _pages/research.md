@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 description: Main research lines. Click on a card for a summary and the key publications of each line.
 nav: true
-nav_order: 3
+nav_order: 2
 display_categories: [Trustworthy AI, Learning & Optimization, Applications]
 category_icons:
   Trustworthy AI: fa-solid fa-scale-balanced

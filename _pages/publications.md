@@ -4,7 +4,7 @@ permalink: /publications/
 title: Publications
 description: Journal articles, conference papers, book chapters and edited books in reverse chronological order.
 nav: true
-nav_order: 2
+nav_order: 3
 chart:
   chartjs: true
 ---
