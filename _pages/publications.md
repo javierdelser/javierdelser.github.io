@@ -14,7 +14,7 @@ chart:
 <div class="row text-center mb-3">
   <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">47,067</h4><small class="text-muted">citations (Google Scholar)<br>42,394 since 2021</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 273</h4><small class="text-muted">h-index / i10-index<br>72 / 222 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">236</h4><small class="text-muted">JCR articles<br>80% Q1 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">237</h4><small class="text-muted">JCR articles<br>80% Q1 since 2021</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-people-group mb-2 text-muted"></i><h4 class="mb-0">227</h4><small class="text-muted">conference contributions</small></div>
 </div>
 

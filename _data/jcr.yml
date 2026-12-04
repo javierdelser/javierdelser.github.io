@@ -1660,6 +1660,15 @@ tanveer2024fuzzy:
   jcr_year: 2024
   jif: 11.9
   quartile: Q1
+terresescudero2026forward:
+  categories:
+  - name: Computer Science, Interdisciplinary Applications
+    quartile: Q1
+  - name: Computer Science, Artificial Intelligence
+    quartile: Q1
+  jcr_year: 2025
+  jif: 7.8
+  quartile: Q1
 torrebastida2015design:
   categories:
   - name: Computer Science, Theory & Methods
