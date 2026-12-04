@@ -1,0 +1,238 @@
+# Abbreviated CV (CVA) in the format of the template of the Spanish State Research Agency (AEI, Ministry of Science, Innovation
+# and Universities). bin/make_cva_pdf.py renders it to assets/pdf/Javier_Del_Ser_CVA.pdf, offered on the CV page.
+#
+# Markup inside texts: **bold**, _italic_ and [text](url).
+# Limits of the template: Part B at most 5,000 characters (including spaces) and the whole CVA at most 4 pages.
+# The script prints the length of Part B and the number of pages, and warns when a limit is exceeded.
+#
+# PRIVACY: the ID number, birth date and phone number are never stored here or published. The public PDF shows
+# "Available on request" in those mandatory fields; fill them in only in the private copy submitted to a call.
+
+completion_date: 04/12/2026
+
+personal:
+  first_name: Javier
+  family_name: Del Ser Lorente
+  gender: Male
+  birth_date: Available on request
+  id_number: Available on request
+  emails:
+    - javier.delser@tecnalia.com
+    - javier.delser@ehu.eus
+  web:
+    - https://javierdelser.github.io/
+    - http://jrlab.science
+  orcid: 0000-0002-1260-9775
+
+current_position:
+  positions:
+    - position: Research Professor (Principal Investigator in AI)
+      start_date: 01/01/2011
+      institution: TECNALIA Research & Innovation
+      department: DIGITAL Unit, Core AI
+    - position: Distinguished Researcher
+      start_date: 20/12/2024
+      institution: University of the Basque Country (EHU)
+      department: Dept. of Mathematics, Faculty of Science and Technology
+  country: Spain
+  phone: Available on request
+  keywords: Artificial Intelligence, Machine Learning, Deep Learning, Trustworthy Artificial Intelligence, Applied Mathematics, Topology
+
+previous_positions:
+  - period: 11/2006-01/2008
+    text: Researcher, CEIT, Spain
+  - period: 02/2008-09/2008
+    text: Professor and researcher, University of Mondragon, Spain
+  - period: 10/2008-12/2010
+    text: Senior research scientist, Fundación Robotiker, Spain
+  - period: 10/2015-12/2024
+    text: Adjunct Professor, University of the Basque Country (EHU), Spain
+
+education:
+  - degree: Ingeniero Superior de Telecomunicación (MSc level)
+    university: University of the Basque Country (EHU), Spain
+    year: 2003
+  - degree: PhD in Control Engineering and Industrial Electronics (Cum Laude)
+    university: Universidad de Navarra, Spain
+    year: 2006
+  - degree: PhD in Information and Communication Technologies (Cum Laude, Extraordinary PhD Award)
+    university: Universidad de Alcalá, Spain
+    year: 2013
+
+# Part B: one paragraph per item; "heading" is printed in bold before the text.
+summary:
+  - heading: Research profile and scientific contributions.
+    text: >-
+      I am Research Professor (Principal Investigator in AI) at TECNALIA and Distinguished Researcher at the Department of Mathematics
+      of the University of the Basque Country (EHU), Distinguished Visiting Professor at the University of Granada (where I direct the
+      TECNALIA Chair in AI) and Visiting Professor at BOKU University (Vienna). I am also an external scientific member of BCAM and
+      Scientific Director of the TECNALIA–EHU–BCAM Joint Research Lab in Applied AI (JRL-A2I). My research addresses Trustworthy and
+      Responsible AI (explainability, fairness, robustness, AI safety and human-centric AI) and Evolutionary Computation and Swarm
+      Intelligence, applied to modelling and optimisation problems in industry, health, transportation, energy and mobility. My main
+      contributions are generative models for counterfactual explanations, auditing and evaluation frameworks for AI-based systems, the
+      definition and responsible governance of general-purpose AI systems, and evolutionary machine learning. Several have become
+      references in the field, e.g. the XAI taxonomy (_Information Fusion_, 2020) and the XAI 2.0 manifesto (_Information Fusion_
+      Annual Best Paper Award 2025).
+  - heading: Scientific output and impact.
+    text: >-
+      237 JCR-indexed journal articles (80% Q1 since 2021), 228 conference contributions, more than 8 book chapters and 6 edited books.
+      Google Scholar (04/12/2026): 47,399 citations (42,702 since 2021), h-index 76 (73 since 2021), i10-index 274 (223 since 2021).
+      Scopus (10/2026): 26,555 citations, h-index 59. Web of Science (10/2026): 20,262 citations, h-index 53.
+      [Clarivate Highly Cited Researcher](https://clarivate.com/highly-cited-researchers/#list) in 2025 and 2026 (Computer Science; in
+      2025, one of only two researchers in Spain in this category; 2026 list published 18/11/2026). Listed every year since 2021 among
+      the top 2% most influential researchers in AI (Stanford/Elsevier, single-year and career-long editions).
+  - heading: Funding, leadership and international collaboration.
+    text: >-
+      I have participated in 84 research projects (31 international; PI of 20) and 22 contracts with companies (≈2M€; PI of 6). I currently
+      lead, as PI and coordinator, the EGOK-IA consortium (Basque Government, ELKARTEK programme, 2026–2027, 1.15M€ in total), and I
+      participate with EHU in the Horizon Europe MSCA Staff Exchanges network MOST-PINN (2026–2030) on physics-informed neural networks.
+      I completed research stays in Finland and the USA. I am one of the 60 members of the
+      [Scientific Panel of independent experts](https://digital-strategy.ec.europa.eu/en/policies/ai-scientific-panel) advising the
+      European Commission on the implementation of the AI Act (2026), I belonged to the team that developed the R&D&I Strategy in AI of
+      the Government of Spain (2019), and I am an ELLIS member (Robust & Trustworthy ML) and TECNALIA’s contact point for ELLIS, CLAIRE
+      and BDVA. In 2026 I was elected to the Board of Governors of AEPIA, the Spanish Association for AI.
+  - heading: Transfer, open science and society.
+    text: >-
+      Co-inventor of 9 patents and 3 IP assets transferred to industry; PI of contracts with companies such as KEYNETIC, VODAFONE UK and
+      IKUSI; co-author of the open-source Python frameworks [jMetalPy](https://github.com/jMetal/jMetalPy) and
+      [VAMOS](https://github.com/vamos-optimization/VAMOS) for multi-objective optimisation. Invited by the Science, Innovation and
+      Universities Commission of the Spanish Senate to give an expert address on the economic and social impact of AI (2025), and
+      invited speaker at ApplAI26, the Applied AI Conference of the Basque Country (2026).
+  - heading: Teaching and training.
+    text: >-
+      Teaching has been a constant throughout my career: teaching assistant and associate lecturer at the University of Navarra
+      (2003–2007; data transmission and coding), Adjunct Professor at EHU (2015–2024; BSc courses on programming, networks and
+      multimedia services) and, since 2017, external lecturer in the Master in Advanced Data Analytics of the University of Málaga, rated
+      best lecturer by students in all six editions. I have led the development of a proposed official Master’s degree in AI, approved
+      by EHU and pending final approval. Supervision: 20 PhD theses (19 defended, one awaiting defence; 2 Extraordinary PhD Awards), 11
+      ongoing, and more than 45 BSc/MSc theses.
+  - heading: Service to the community.
+    text: >-
+      Area Editor of _Information Fusion_ and Associate Editor of _Swarm and Evolutionary Computation_, _Cognitive Computation_ and _IEEE
+      Transactions on Intelligent Transportation Systems_; reviewer for more than 40 journals; expert evaluator for 15 international R&D
+      funding agencies; member of the organizing committees of more than 100 conferences and workshops, including General Chair of IEEE
+      ITSC 2023, IDC 2018, ICHSA 2017 and MOBILIGHT 2011 (all in Bilbao).
+  - heading: Other distinctions.
+    text: >-
+      BRTA Prize to the Best Research Trajectory (2023, >3,400 researchers); IJCNN 2024 Best Paper Award (>1,000 papers); IEEE ITS
+      Magazine Outstanding Research Paper (High Commendation) Award (2023); IEEE ITS Society Certificate of Appreciation (2023); Talento
+      de Bizkaia Prize (2011). IEEE Senior Member (2012). ANECA-accredited Associate and Full Professor (2020); Established Researcher R3
+      (2024).
+
+# Part C
+publications:
+  note: Selected for impact and relevance; Google Scholar citation counts as of 04/12/2026.
+  items:
+    - >-
+      X. Xing, F. Shi, J. Huang, …, **J. Del Ser**, G. Yang (10/11). 2025. On the caveats of AI autophagy. _Nature Machine
+      Intelligence_, 7(2): 172–180. DOI: 10.1038/s42256-025-00984-1. Citations: 60.
+    - >-
+      L. Longo, M. Brcic, F. Cabitza, …, **J. Del Ser**, …, S. Stumpf (6/19). 2024. Explainable Artificial Intelligence (XAI) 2.0: A
+      manifesto of open challenges and interdisciplinary research directions. _Information Fusion_, 106: 102301. DOI:
+      10.1016/j.inffus.2024.102301. Annual Best Paper Award 2025. Citations: 1,199.
+    - >-
+      I. Triguero, D. Molina, J. Poyatos, **J. Del Ser**, F. Herrera. 2024. General Purpose Artificial Intelligence Systems (GPAIS):
+      Properties, definition, taxonomy, societal implications and responsible governance. _Information Fusion_, 103: 102135. DOI:
+      10.1016/j.inffus.2023.102135. Citations: 196.
+    - >-
+      **J. Del Ser**, A. Barredo-Arrieta, N. Díaz-Rodríguez, F. Herrera, A. Saranti, A. Holzinger. 2024. On generating trustworthy
+      counterfactual explanations. _Information Sciences_, 655: 119898. DOI: 10.1016/j.ins.2023.119898. Citations: 174.
+    - >-
+      N. Díaz-Rodríguez, **J. Del Ser**, M. Coeckelbergh, M. López de Prado, E. Herrera-Viedma, F. Herrera. 2023. Connecting the dots
+      in trustworthy Artificial Intelligence: From AI principles, ethics, and key requirements to responsible AI systems and regulation.
+      _Information Fusion_, 99: 101896. DOI: 10.1016/j.inffus.2023.101896. Citations: 1,539.
+    - >-
+      S. Ali, T. Abuhmed, S. El-Sappagh, …, **J. Del Ser**, …, F. Herrera (8/10). 2023. Explainable Artificial Intelligence (XAI): What
+      we know and what is left to attain Trustworthy Artificial Intelligence. _Information Fusion_, 99: 101805. DOI:
+      10.1016/j.inffus.2023.101805. Citations: 2,852.
+    - >-
+      K. Muhammad, A. Ullah, J. Lloret, **J. Del Ser**, V. H. C. de Albuquerque. 2021. Deep learning for safe autonomous driving:
+      Current challenges and future directions. _IEEE Transactions on Intelligent Transportation Systems_, 22(7): 4316–4336. DOI:
+      10.1109/TITS.2020.3032227. Citations: 1,000.
+    - >-
+      S. González, S. García, **J. Del Ser**, L. Rokach, F. Herrera. 2020. A practical tutorial on bagging and boosting based ensembles
+      for machine learning: Algorithms, software tools, performance study, practical perspectives and opportunities. _Information
+      Fusion_, 64: 205–237. DOI: 10.1016/j.inffus.2020.07.007. Citations: 733.
+    - >-
+      A. Barredo Arrieta, N. Díaz-Rodríguez, **J. Del Ser**, …, F. Herrera (3/12). 2020. Explainable Artificial Intelligence (XAI):
+      Concepts, taxonomies, opportunities and challenges toward responsible AI. _Information Fusion_, 58: 82–115. DOI:
+      10.1016/j.inffus.2019.12.012. Citations: 19,061.
+    - >-
+      **J. Del Ser**, E. Osaba, D. Molina, …, F. Herrera (1/10). 2019. Bio-inspired computation: Where we stand and what’s next.
+      _Swarm and Evolutionary Computation_, 48: 220–250. DOI: 10.1016/j.swevo.2019.04.008. Citations: 717.
+
+conferences:
+  items:
+    - >-
+      F. Hosseini, **J. Del Ser**. As simple as possible, but not simpler: When reservoir computing rivals deep learning in hydrological
+      prediction. Oral presentation. International Joint Conference on Neural Networks (IJCNN 2026), special session on reservoir
+      computing. 21–26/06/2026, Maastricht (Netherlands). IEEE, 1–8.
+    - >-
+      **J. Del Ser**. Don’t p-AI-nic! Education, critical thinking, and responsibility in AI. Invited lecture. ApplAI26 – Applied AI
+      Conference of the Basque Country (3rd edition). 13/05/2026, Kursaal Congress Centre, Donostia-San Sebastián (Spain).
+    - >-
+      A. Andres, **J. Del Ser**. D-CRISP: Explaining object detectors by combining randomized and segment-based perturbations. Oral
+      presentation. 28th European Conference on Artificial Intelligence (ECAI 2025). 25–30/10/2025, Bologna (Italy). Frontiers in AI
+      and Applications, 413: 217–224.
+    - >-
+      **J. Del Ser**, A. Martinez-Seras, M. N. Bilbao, J. L. Lobo, I. Laña, F. Herrera. Balancing performance, efficiency and robustness
+      in open-world machine learning via evolutionary multi-objective model compression. Oral presentation. International Joint
+      Conference on Neural Networks (IJCNN 2024). 30/06–05/07/2024, Yokohama (Japan). Best Paper Award (>1,000 papers).
+
+projects:
+  note: >-
+    Overall: 84 research projects (53 national/regional, 31 international), 20 of them as PI (16 and 4, respectively). Most relevant
+    ones (status: all funded):
+  items:
+    - >-
+      **EGOK-IA**: AI that remembers and learns the unknown. Ref. KK-2026/00050 (prev. phase KK-2025/00081). Basque Government,
+      ELKARTEK programme. PI: J. Del Ser (TECNALIA). 2026–2027. 1.15M€ (consortium). Role: PI and consortium coordinator.
+    - >-
+      **MOST-PINN**: Monitoring Offshore Structures using Physics-Informed Neural Networks. Ref. 101342459. European Commission, Horizon
+      Europe, MSCA Staff Exchanges. Coordinator: Politecnico di Torino (Italy). 01/10/2026–30/09/2030. 868,560€ (EU contribution; EHU:
+      139,590€). Role: researcher (EHU team).
+    - >-
+      **IN-DEEP**: Real-time inversion using self-explainable deep learning driven by expert knowledge. Ref. 101119556. European
+      Commission, Horizon Europe, MSCA Doctoral Networks. 2024–2028. 220K€ (TECNALIA). Role: lead researcher.
+    - >-
+      **FARADAI**: Frugal and Robust AI for Defence Advanced Intelligence. Ref. 101103386 (EDF-2021-DIGIT-R-FL). European Commission,
+      European Defence Fund. Coordinator: CERTH (Greece). 2022–2026. 450K€ (TECNALIA). Role: researcher.
+    - >-
+      **ULTIMATE**: Multi-level trustworthiness to improve the adoption of hybrid artificial intelligence. Call
+      HORIZON-CL4-2021-HUMAN-01-01. European Commission, Horizon Europe. 2022–2026. 500K€ (TECNALIA). Role: lead researcher.
+    - >-
+      **AI4ES**: CERVERA Network of Excellence on Data-Based Enabling Technologies. CDTI, CERVERA programme. 2021–2023. 1.1M€
+      (TECNALIA). Role: lead researcher.
+    - >-
+      **3KIA**: Integral and cross-cutting approach to the design and deployment of trustworthy AI-based systems. Ref. KK-2020/00049.
+      Basque Government, ELKARTEK programme. PI: J. Del Ser (TECNALIA). 2020–2022. 1.3M€. Role: consortium coordinator.
+    - >-
+      **BID3A**: Big Data for a RIS3 Regional Strategy. Ref. KK-2015/0000080. Basque Government, ELKARTEK programme. PI: J. Del Ser
+      (TECNALIA). 2015–2016. 400K€.
+
+transfer:
+  note: "Selection of the most relevant activities:"
+  items:
+    - >-
+      **Patents**: co-inventor of 9 patents, e.g. D. Domínguez, M. A. Campo, B. Pérez, M. Sánchez, **J. Del Ser**, P. Prieto.
+      Television channel amplification system. EP2393226B1, granted 2013, exploited by IKUSI; I. Laña, **J. Del Ser**, J. L. Lobo,
+      M. N. Bilbao. Method, system and computer program product for traffic prediction. EP20383078.1, 2020.
+    - >-
+      Machine learning for software-defined networks. Company: KEYNETIC S.A. PI: J. Del Ser (TECNALIA). 2019–2021. 20K€.
+    - >-
+      Technical expert witness in telecommunications. Company: VODAFONE UK. PI: J. Del Ser (TECNALIA). 2018–2019. 27K€.
+    - >-
+      CYBERSID: Detection of cyberbullying and identity theft. Company: Informática de Euskadi. 2015–2016. 28K€. Role: researcher.
+    - >-
+      IP transfer of the OPTIKIT asset (energy-aware production scheduler) to Irish Manufacturing Research (IMR, Ireland). 2015. 30K€.
+      Role: co-inventor of the asset.
+    - >-
+      Conceptual, logical and physical technology architecture for the integrated data analytics platform of Yachay City (Ecuador). PI:
+      J. Del Ser (TECNALIA). 2014–2015. 154K€.
+    - >-
+      Strategic National R&D Plan of the Government of Colombia (public tender). 2012–2013. 751K$. Role: coordinator of the research
+      plan for the telecommunication sector.
+    - >-
+      VITAL – Vida Digital. Company: EUSKALTEL. PI: J. Del Ser. 2009–2011. 223K€.
+    - >-
+      IKUP2P (confidential). Company: IKUSI. PI: J. Del Ser. 2008–2010. 218K€.

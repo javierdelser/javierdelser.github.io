@@ -19,3 +19,7 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# Private CVA data (ID number, birth date) and the private CVA PDF: never commit or publish
+bin/cva/private.yml
+bin/cva/private/

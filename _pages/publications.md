@@ -12,8 +12,8 @@ chart:
 <!-- _pages/publications.md -->
 
 <div class="row text-center mb-3">
-  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">47,067</h4><small class="text-muted">citations (Google Scholar)<br>42,394 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 273</h4><small class="text-muted">h-index / i10-index<br>72 / 222 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">47,399</h4><small class="text-muted">citations (Google Scholar)<br>42,702 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 274</h4><small class="text-muted">h-index / i10-index<br>73 / 223 since 2021</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">237</h4><small class="text-muted">JCR articles<br>80% Q1 since 2021</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-people-group mb-2 text-muted"></i><h4 class="mb-0">228</h4><small class="text-muted">conference contributions</small></div>
 </div>
@@ -26,12 +26,12 @@ chart:
   document.addEventListener("DOMContentLoaded", () => {
     const el = document.getElementById("citations-chart");
     if (!el || typeof Chart === "undefined") return;
-    new Chart(el, {"type": "bar", "data": {"labels": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "datasets": [{"label": "Citations per year (Google Scholar)", "data": [125, 144, 193, 257, 375, 417, 797, 1628, 3040, 4228, 5603, 7794, 10583, 10835], "backgroundColor": "#2f5ba8", "borderColor": "#1f3a6e", "borderWidth": 1, "borderRadius": 3}]}, "options": {"plugins": {"legend": {"display": false}}, "scales": {"y": {"beginAtZero": true, "ticks": {"precision": 0}}}, "maintainAspectRatio": false}});
+    new Chart(el, {"type": "bar", "data": {"labels": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "datasets": [{"label": "Citations per year (Google Scholar)", "data": [125, 145, 194, 257, 375, 416, 798, 1632, 3039, 4239, 5599, 7809, 10601, 11191], "backgroundColor": "#2f5ba8", "borderColor": "#1f3a6e", "borderWidth": 1, "borderRadius": 3}]}, "options": {"plugins": {"legend": {"display": false}}, "scales": {"y": {"beginAtZero": true, "ticks": {"precision": 0}}}, "maintainAspectRatio": false}});
   });
 </script>
 
 <p class="text-muted small">
-Citations per year according to <a href="https://scholar.google.com/citations?user=p_wY0zUAAAAJ" target="_blank">Google Scholar</a> (retrieved November 2026; 2026 is a partial year).
+Citations per year according to <a href="https://scholar.google.com/citations?user=p_wY0zUAAAAJ" target="_blank">Google Scholar</a> (retrieved December 2026; 2026 is a partial year).
 Per-paper citation counts are shown as Google Scholar badges next to each publication.
 Other databases (October 2026): Scopus 26,555 citations, h-index 59; Web of Science 20,262 citations, h-index 53.
 Profiles:

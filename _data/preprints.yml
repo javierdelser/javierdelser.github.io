@@ -41,3 +41,7 @@
   authors: "Junjia Mi, Shuai Wang, Miren Nekane Bilbao, Javier Del Ser, Shuai Liu"
 - title: "Spike-Density Gating for Efficient Spiking Transformers"
   authors: "Doheun Cha, Md Tanvir Islam, Javier Del Ser, Khan Muhammad, Sangtae Ahn"
+- title: "A dataset of reference fronts and decision vectors for real-world and realistic constrained multi-objective optimization problems"
+  authors: "Nicolas Rodríguez, Daniel Molina-Pérez, Antonio J. Nebro, Javier Del Ser, Carlos A. Coello Coello"
+- title: "ssbroyden-optimistix: A package for the self-scaled Broyden family of quasi-Newton methods in JAX, for scientific machine learning"
+  authors: "Ivan Bioli, Mikel Mendibe, Javier Del Ser, Giancarlo Sangalli"

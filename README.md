@@ -44,8 +44,19 @@ ruby bin/make_full_cv_pdf.rb              # builds the site, then prints the ful
 ruby bin/make_full_cv_pdf.rb --no-build   # reuse an existing _site/ build
 ```
 
-The buttons are added by `_layouts/cv.liquid` (a local override of the theme's CV layout), using `cv_pdf_summary` and `cv_pdf_full`
-in the front matter of `_pages/cv.md`.
+A third button, **CVA**, offers `assets/pdf/Javier_Del_Ser_CVA.pdf`: the abbreviated CV in the format of the template of the Spanish State
+Research Agency (AEI). Its content lives in `_data/cva.yml` (Parts A, B and C of the template); edit it and regenerate the PDF with:
+
+```bash
+python3 bin/make_cva_pdf.py   # prints the length of Part B (max. 5,000 characters) and the page count (max. 4)
+```
+
+The ID number, birth date and phone number are never stored in the repository: the public CVA shows "Available on request" in those fields.
+For submissions, `python3 bin/make_cva_pdf.py --private` fills them in from `bin/cva/private.yml` and writes
+`bin/cva/private/Javier_Del_Ser_CVA_private.pdf`; both paths are git-ignored and outside the website.
+
+The buttons are added by `_layouts/cv.liquid` (a local override of the theme's CV layout), using `cv_pdf_summary`, `cv_pdf_full` and
+`cv_pdf_cva` in the front matter of `_pages/cv.md`.
 
 ## Local preview
 

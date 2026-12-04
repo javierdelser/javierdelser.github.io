@@ -1,47 +1,47 @@
 metadata:
-  last_updated: '2026-11-28'
+  last_updated: '2026-12-04'
   source: https://scholar.google.com/citations?user=p_wY0zUAAAAJ
 papers:
   ZzlSgRqYykMC:
     title: 'Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI'
     year: '2020'
-    citations: 18866
+    citations: 19061
   KWzIFqRkAKkC:
     title: 'Explainable Artificial Intelligence (XAI): What we know and what is left to attain Trustworthy Artificial Intelligence'
     year: '2023'
-    citations: 2827
+    citations: 2852
   Zh0EY9V9P6UC:
     title: 'Connecting the dots in trustworthy Artificial Intelligence: From AI principles, ethics, and key requirements to responsible AI systems and regulation'
     year: '2023'
-    citations: 1532
+    citations: 1539
   z8nqeaKD1nsC:
     title: 'Explainable Artificial Intelligence (XAI) 2.0: A manifesto of open challenges and interdisciplinary research directions'
     year: '2024'
-    citations: 1181
+    citations: 1199
   Ade32sEp0pkC:
     title: 'Deep learning for safe autonomous driving: Current challenges and future directions'
     year: '2020'
-    citations: 995
+    citations: 1000
   NXb4pA-qfm4C:
     title: 'Data fusion and machine learning for industrial prognosis: Trends and perspectives towards Industry 4.0'
     year: '2019'
-    citations: 968
+    citations: 969
   IaI1MmNe2tcC:
     title: 'A practical tutorial on bagging and boosting based ensembles for machine learning: Algorithms, software tools, performance study, practical perspectives and opportunities'
     year: '2020'
-    citations: 731
+    citations: 733
   cWzG1nlazyYC:
     title: 'Bio-inspired computation: Where we stand and what''s next'
     year: '2019'
-    citations: 716
+    citations: 717
   PoWvk5oyLR8C:
     title: 'Road traffic forecasting: Recent advances and new challenges'
     year: '2018'
-    citations: 546
+    citations: 547
   NDuN12AVoxsC:
     title: A tutorial on the design, experimentation and application of metaheuristic algorithms to real-world optimization problems
     year: '2021'
-    citations: 524
+    citations: 527
   pyW8ca7W8N0C:
     title: A survey on applications of the harmony search algorithm
     year: '2013'
@@ -57,23 +57,23 @@ papers:
   QyXJ3EUuO1IC:
     title: 'Explainable Artificial Intelligence (XAI) on Time Series Data: A Survey'
     year: '2021'
-    citations: 409
+    citations: 411
   fQNAKQ3IYiAC:
     title: A critical review of robustness in power grids using complex networks concepts
     year: '2015'
-    citations: 385
+    citations: 388
   8dzOF9BpDQoC:
     title: 'Deep neural networks in the cloud: Review, applications, challenges and research directions'
     year: '2023'
-    citations: 345
+    citations: 347
   QYdC8u9Cj1oC:
     title: 'jMetalPy: a Python Framework for Multi-Objective Optimization with Metaheuristics'
     year: '2019'
-    citations: 341
+    citations: 343
   jL-93Qbq4QoC:
     title: 'Comprehensive taxonomies of nature-and bio-inspired optimization: Inspiration versus algorithmic behavior, critical analysis recommendations'
     year: '2020'
-    citations: 334
+    citations: 335
   69ZgNCALVd0C:
     title: Swin transformer for fast MRI
     year: '2022'
@@ -81,7 +81,7 @@ papers:
   27LrP4qxOz0C:
     title: 'Vision-based semantic segmentation in scene understanding for autonomous driving: Recent achievements, challenges, and outlooks'
     year: '2022'
-    citations: 319
+    citations: 322
   OU6Ihb5iCvQC:
     title: 'The coral reefs optimization algorithm: a novel metaheuristic for efficiently solving optimization problems'
     year: '2014'
@@ -89,7 +89,7 @@ papers:
   YsrPvlHIBpEC:
     title: Information fusion as an integrative cross-cutting enabler to achieve robust, explainable, and trustworthy medical artificial intelligence
     year: '2022'
-    citations: 285
+    citations: 286
   hCrLmN-GePgC:
     title: 'Big Data for transportation and mobility: recent advances, trends and challenges'
     year: '2018'
@@ -97,11 +97,11 @@ papers:
   pAkWuXOU-OoC:
     title: A prescription of methodological guidelines for comparing bio-inspired optimization algorithms
     year: '2021'
-    citations: 237
+    citations: 239
   _5tno0g5mFcC:
     title: Activity recognition using temporal optical flow convolutional features and multilayer LSTM
     year: '2018'
-    citations: 237
+    citations: 238
   dQ2og3OwTAUC:
     title: 'Millimeter-wave V2V communications: Distributed association and beam alignment'
     year: '2017'
@@ -109,23 +109,23 @@ papers:
   An6A6Jpfc1oC:
     title: 'Data harmonisation for information fusion in digital healthcare: A state-of-the-art systematic review, meta-analysis and future research directions'
     year: '2022'
-    citations: 218
+    citations: 220
   mUJArPsKIAAC:
     title: Artificial Intelligence of Things-assisted two-stream neural network for anomaly detection in surveillance Big Video Data
     year: '2022'
-    citations: 205
+    citations: 206
   t-hv7AR41mYC:
     title: 'General Purpose Artificial Intelligence Systems (GPAIS): Properties, definition, taxonomy, societal implications and responsible governance'
     year: '2024'
-    citations: 195
+    citations: 196
   D_tqNUsBuKoC:
     title: 'Deep learning for brain age estimation: A systematic review'
     year: '2023'
-    citations: 191
+    citations: 195
   U_HPUtbDl20C:
     title: 'Deepsmoke: Deep learning model for smoke detection and segmentation in outdoor environments'
     year: '2021'
-    citations: 191
+    citations: 193
   S16KYo8Pm5AC:
     title: A discrete and improved bat algorithm for solving a medical goods distribution problem with pharmacological waste collection
     year: '2019'
@@ -138,14 +138,14 @@ papers:
     title: 'Deep learning for road traffic forecasting: Does it make a difference?'
     year: '2021'
     citations: 180
+  jtI9f0ekYq0C:
+    title: A review of deep learning‐based approaches for deepfake content detection
+    year: '2024'
+    citations: 179
   HtS1dXgVpQUC:
     title: 'Online heart monitoring systems on the internet of health things environments: A survey, a reference model and an outlook'
     year: '2020'
     citations: 178
-  jtI9f0ekYq0C:
-    title: A review of deep learning‐based approaches for deepfake content detection
-    year: '2024'
-    citations: 177
   r0BpntZqJG4C:
     title: A new grouping genetic algorithm for clustering problems
     year: '2012'
@@ -153,7 +153,7 @@ papers:
   37UQlXuwjP4C:
     title: On generating trustworthy counterfactual explanations
     year: '2024'
-    citations: 172
+    citations: 174
   DUooU5lO8OsC:
     title: 'Taming the latency in multi-user VR 360°: A QoE-aware deep learning-aided multicast framework'
     year: '2020'
@@ -161,7 +161,7 @@ papers:
   T_ojBgVMvoEC:
     title: 'Panchromatic and multispectral image fusion for remote sensing and earth observation: Concepts, taxonomy, literature review, evaluation methodologies and challenges ahead'
     year: '2023'
-    citations: 164
+    citations: 165
   tHtfpZlB6tUC:
     title: Prediction of Alzheimer's progression based on multimodal deep-learning-based fusion and visual explainability of time-series data
     year: '2023'
@@ -173,11 +173,11 @@ papers:
   e_rmSamDkqQC:
     title: 'On the imputation of missing data for road traffic forecasting: New insights and novel techniques'
     year: '2018'
-    citations: 151
+    citations: 152
   MIg0yeAD4ggC:
     title: 'Fuzz-ClustNet: Coupled fuzzy clustering and deep neural networks for Arrhythmia detection from ECG signals'
     year: '2023'
-    citations: 148
+    citations: 149
   5qfkUJPXOUwC:
     title: A discrete water cycle algorithm for solving the symmetric and asymmetric traveling salesman problem
     year: '2018'
@@ -189,7 +189,7 @@ papers:
   1Ye0OR6EYb4C:
     title: 'Evolutionary multitask optimization: a methodological overview, challenges, and future research directions'
     year: '2022'
-    citations: 125
+    citations: 126
   WqliGbK-hY8C:
     title: 'The role of local urban traffic and meteorological conditions in air pollution: A data-based case study in Madrid, Spain'
     year: '2016'
@@ -201,11 +201,11 @@ papers:
   AHdEip9mkN0C:
     title: 'DeepReS: A deep learning-based video summarization strategy for resource-constrained industrial surveillance scenarios'
     year: '2019'
-    citations: 111
+    citations: 112
   uDGL6kOW6j0C:
     title: 'From data to actions in intelligent transportation systems: A prescription of functional requirements for model actionability'
     year: '2021'
-    citations: 111
+    citations: 112
   PVjk1bu6vJQC:
     title: Evolving spiking neural networks for online learning over drifting data streams
     year: '2018'
@@ -213,11 +213,11 @@ papers:
   Xz60mAmATU4C:
     title: Region-based evidential deep learning to quantify uncertainty and improve robustness of brain tumor segmentation
     year: '2023'
-    citations: 105
+    citations: 106
   GFxP56DSvIMC:
     title: Intelligent embedded vision for summarization of multiview videos in IIoT
     year: '2019'
-    citations: 103
+    citations: 104
   9c2xU6iGI7YC:
     title: Adaptive long-term traffic state estimation with evolving spiking neural networks
     year: '2019'
@@ -229,11 +229,11 @@ papers:
   LK8CI43ZvvMC:
     title: Intelligent underwater object detection and image restoration for autonomous underwater vehicles
     year: '2023'
-    citations: 100
+    citations: 101
   2v_ZtQDX9iAC:
     title: Fuzzy attention neural network to tackle discontinuity in airway segmentation
     year: '2023'
-    citations: 98
+    citations: 99
   zCSUwVk65WsC:
     title: 'Traveling salesman problem: a perspective review of recent research and new results with bio-inspired metaheuristics'
     year: '2020'
@@ -241,7 +241,7 @@ papers:
   NxmKEeNBbOMC:
     title: Accurate long-term air temperature prediction with machine learning models and data reduction techniques
     year: '2023'
-    citations: 96
+    citations: 97
   sszUF3NjhM4C:
     title: Human short long-term cognitive memory mechanism for visual monitoring in IoT-assisted smart cities
     year: '2021'
@@ -249,7 +249,7 @@ papers:
   sfnaS5RM6jYC:
     title: 'Fuzzy deep learning for the diagnosis of Alzheimer''s disease: Approaches and challenges'
     year: '2024'
-    citations: 94
+    citations: 95
   AZju0d2GQJ0C:
     title: 'A tutorial on federated learning from theory to practice: Foundations, software frameworks, exemplary use cases, and selected trends'
     year: '2024'
@@ -261,11 +261,11 @@ papers:
   RXiHnyRawswC:
     title: 'A Design Framework for operationalizing Trustworthy Artificial Intelligence in Healthcare: Requirements, Tradeoffs and Challenges for its Clinical Adoption'
     year: '2025'
-    citations: 87
+    citations: 88
   OBSaB-F7qqsC:
     title: 'Randomization-based machine learning in renewable energy prediction problems: Critical literature review, new results and perspectives'
     year: '2022'
-    citations: 87
+    citations: 88
   738O_yMBCRsC:
     title: A coral reefs optimization algorithm with harmony search operators for accurate wind speed prediction
     year: '2015'
@@ -285,7 +285,7 @@ papers:
   wyM6WWKXmoIC:
     title: 'Responsible artificial intelligence systems: A roadmap to society’s trust through trustworthy AI, auditability, accountability, and governance'
     year: '2025'
-    citations: 80
+    citations: 81
   LgRImbQfgY4C:
     title: Unsupervised anomaly detection in stream data with online evolving spiking neural networks
     year: '2021'
@@ -293,7 +293,7 @@ papers:
   RoXSNcbkSzsC:
     title: Adaptive multifactorial evolutionary optimization for multitask reinforcement learning
     year: '2021'
-    citations: 77
+    citations: 78
   rTD5ala9j4wC:
     title: 'Energy-aware multi-objective job shop scheduling optimization with metaheuristics in manufacturing industries: a critical survey, results, and perspectives'
     year: '2022'
@@ -309,7 +309,7 @@ papers:
   sA9dB-pw3HoC:
     title: Large-kernel attention for 3D medical image segmentation
     year: '2024'
-    citations: 75
+    citations: 76
   Ak0FvsSvgGUC:
     title: 'Community detection in networks using bio-inspired optimization: Latest developments, new results and perspectives with a selection of recent meta-heuristics'
     year: '2020'
@@ -338,26 +338,26 @@ papers:
     title: 'Vision-based personalized wireless capsule endoscopy for smart healthcare: taxonomy, literature review, opportunities and challenges'
     year: '2020'
     citations: 66
-  TQgYirikUcIC:
-    title: A tutorial on H. 264/SVC scalable video coding and its tradeoff between quality, coding efficiency and performance
-    year: '2011'
-    citations: 63
   2VqYfGB8ITEC:
     title: Novelty search for global optimization
     year: '2019'
+    citations: 64
+  TQgYirikUcIC:
+    title: A tutorial on H. 264/SVC scalable video coding and its tradeoff between quality, coding efficiency and performance
+    year: '2011'
     citations: 63
   5MTHONV0fEkC:
     title: Multiview summarization and activity recognition meet edge computing in IoT environments
     year: '2020'
     citations: 62
+  KNjnJ3z-R6IC:
+    title: 'Bio-inspired computation for big data fusion, storage, processing, learning and visualization: state of the art and future directions'
+    year: '2025'
+    citations: 62
   70eg2SAEIzsC:
     title: A multi-objective grouping harmony search algorithm for the optimal distribution of 24-hour medical emergency units
     year: '2013'
     citations: 61
-  KNjnJ3z-R6IC:
-    title: 'Bio-inspired computation for big data fusion, storage, processing, learning and visualization: state of the art and future directions'
-    year: '2025'
-    citations: 60
   v1_lew4L6wgC:
     title: Error control and loss functions for the deep learning inversion of borehole resistivity measurements
     year: '2021'
@@ -382,6 +382,10 @@ papers:
     title: 'Lights and shadows in Evolutionary Deep Learning: Taxonomy, critical methodological analysis, cases of study, learned lessons, recommendations and challenges'
     year: '2021'
     citations: 58
+  ji7lAbPyDbYC:
+    title: Toward fully automated inspection of critical assets supported by autonomous mobile robots, vision sensors, and artificial intelligence
+    year: '2024'
+    citations: 58
   rmuvC79q63oC:
     title: ECG-based pulse detection during cardiac arrest using random forest classifier
     year: '2019'
@@ -389,10 +393,6 @@ papers:
   X9ykpCP0fEIC:
     title: 'Greybox XAI: A Neural-Symbolic learning framework to produce interpretable predictions for image classification'
     year: '2022'
-    citations: 56
-  ji7lAbPyDbYC:
-    title: Toward fully automated inspection of critical assets supported by autonomous mobile robots, vision sensors, and artificial intelligence
-    year: '2024'
     citations: 56
   EUQCXRtRnyEC:
     title: Fuzzy-logic based framework for spectrum availability assessment in cognitive radio systems
@@ -429,11 +429,11 @@ papers:
   7H_MAutzIkAC:
     title: 'AT-MFCGA: An adaptive transfer-guided multifactorial cellular genetic algorithm for evolutionary multitasking'
     year: '2021'
-    citations: 50
+    citations: 51
   UmS_249rOGwC:
     title: Deep learning for understanding multilabel imbalanced Chest X-ray datasets
     year: '2023'
-    citations: 49
+    citations: 50
   6yz0xqPARnAC:
     title: Evolutionary LSTM-FCN networks for pattern classification in industrial processes
     year: '2020'
@@ -453,11 +453,11 @@ papers:
   PELIpwtuRlgC:
     title: Understanding daily mobility patterns in urban road networks using traffic flow analytics
     year: '2016'
-    citations: 45
+    citations: 46
   KI9T_ytC6pkC:
     title: Adaptive clustering and weighted regularization contrastive learning framework for unsupervised person re-identification
     year: '2025'
-    citations: 44
+    citations: 46
   JV2RwH3_ST0C:
     title: Evaluating the internationalization success of companies through a hybrid grouping harmony search—extreme learning machine approach
     year: '2012'
@@ -470,6 +470,10 @@ papers:
     title: 'Vessel-GAN: Angiographic reconstructions from myocardial CT perfusion with explainable generative adversarial networks'
     year: '2022'
     citations: 44
+  iyewoVqAXLQC:
+    title: 'Managing the Unknown in Machine Learning: Definitions, Related Areas, Recent Advances, and Prospects'
+    year: '2024'
+    citations: 44
   dhFuZR0502QC:
     title: A comparative study of two hybrid grouping evolutionary techniques for the capacitated P-median problem
     year: '2012'
@@ -478,14 +482,10 @@ papers:
     title: 'HDL: Hybrid deep learning for the synthesis of myocardial velocity maps in digital twins for cardiac analysis'
     year: '2022'
     citations: 42
-  iyewoVqAXLQC:
-    title: 'Managing the Unknown in Machine Learning: Definitions, Related Areas, Recent Advances, and Prospects'
-    year: '2024'
-    citations: 42
   lvd772isFD0C:
     title: 'Soft computing for swarm robotics: new trends and applications'
     year: '2020'
-    citations: 41
+    citations: 42
   p2g8aNsByqUC:
     title: A coral reefs optimization algorithm for optimal mobile network deployment with electromagnetic pollution control criterion
     year: '2014'
@@ -558,13 +558,13 @@ papers:
     title: Optimal microgrid topology design and siting of distributed generation sources using a multi-objective substrate layer coral reefs optimization algorithm
     year: '2018'
     citations: 33
-  TIZ-Mc8IlK0C:
-    title: 'DRED: An evolutionary diversity generation method for concept drift adaptation in online learning environments'
-    year: '2018'
-    citations: 32
   xGWFX6Gbr9MC:
     title: Enhancing trust in automated 3D point cloud data interpretation through explainable counterfactuals
     year: '2025'
+    citations: 33
+  TIZ-Mc8IlK0C:
+    title: 'DRED: An evolutionary diversity generation method for concept drift adaptation in online learning environments'
+    year: '2018'
     citations: 32
   NMxIlDl6LWMC:
     title: On the design of a novel two-objective harmony search approach for distance-and connectivity-based localization in wireless sensor networks
@@ -665,7 +665,7 @@ papers:
   SIv7DqKytYAC:
     title: A fingerprint-based localization algorithm based on LSTM and data expansion method for sparse samples
     year: '2022'
-    citations: 24
+    citations: 25
   2osOgNQ5qMEC:
     title: A novel harmony search based spectrum allocation technique for cognitive radio networks
     year: '2010'
@@ -690,6 +690,10 @@ papers:
     title: 'Modelling electricity consumption during the COVID19 pandemic: datasets, models, results and a research agenda'
     year: '2023'
     citations: 24
+  9NZAP19TdFAC:
+    title: 'The paradox of success in evolutionary and bioinspired optimization: Revisiting critical issues, key studies, and methodological pathways'
+    year: '2025'
+    citations: 24
   ZuybSZzF8UAC:
     title: Community detection in graphs based on surprise maximization using firefly heuristics
     year: '2016'
@@ -702,8 +706,8 @@ papers:
     title: Multi-objective optimization of bike routes for last-mile package delivery with drop-offs
     year: '2018'
     citations: 23
-  9NZAP19TdFAC:
-    title: 'The paradox of success in evolutionary and bioinspired optimization: Revisiting critical issues, key studies, and methodological pathways'
+  q0uBw5dMOAkC:
+    title: Research Frontiers in Machine Learning & Knowledge Extraction
     year: '2025'
     citations: 23
   4JMBOYKVnBMC:
@@ -717,10 +721,6 @@ papers:
   u5HHmVD_uO8C:
     title: Asymmetric joint source-channel coding for correlated sources with blind HMM estimation at the receiver
     year: '2005'
-    citations: 22
-  q0uBw5dMOAkC:
-    title: Research Frontiers in Machine Learning & Knowledge Extraction
-    year: '2025'
     citations: 22
   wMgC3FpKEyYC:
     title: Simultaneously evolving deep reinforcement learning models using multifactorial optimization
@@ -738,6 +738,10 @@ papers:
     title: 'World models in artificial intelligence: sensing, learning, and reasoning like a child'
     year: '2025'
     citations: 21
+  VL0QpB8kHFEC:
+    title: Hybridizing cartesian genetic programming and harmony search for adaptive feature construction in supervised learning problems
+    year: '2017'
+    citations: 21
   kz9GbA2Ns4gC:
     title: A heuristic approach to the multicriteria design of IaaS cloud infrastructures for Big Data applications
     year: '2018'
@@ -754,9 +758,13 @@ papers:
     title: Dilated LSTM networks for short-term traffic forecasting using network-wide vehicle trajectory data
     year: '2020'
     citations: 20
-  VL0QpB8kHFEC:
-    title: Hybridizing cartesian genetic programming and harmony search for adaptive feature construction in supervised learning problems
-    year: '2017'
+  PyEswDtIyv0C:
+    title: 'QuickLook: Movie summarization using scene-based leading characters with psychological cues fusion'
+    year: '2021'
+    citations: 20
+  4aZ_i-5WJEQC:
+    title: Using offline data to speed up reinforcement learning in procedurally generated environments
+    year: '2025'
     citations: 20
   5awf1xo2G04C:
     title: A feature selection method for author identification in interactive communications based on supervised learning and language typicality
@@ -774,10 +782,6 @@ papers:
     title: On the application of a hybrid harmony search algorithm to node localization in anchor-based wireless sensor networks
     year: '2011'
     citations: 19
-  PyEswDtIyv0C:
-    title: 'QuickLook: Movie summarization using scene-based leading characters with psychological cues fusion'
-    year: '2021'
-    citations: 19
   4OULZ7Gr8RgC:
     title: Robustness of different TMR granularities in shared wishbone architectures on SRAM FPGA
     year: '2012'
@@ -785,10 +789,6 @@ papers:
   PVgj2kMGcgYC:
     title: 'Stream learning in energy IoT systems: a case study in combined cycle power plants'
     year: '2020'
-    citations: 19
-  4aZ_i-5WJEQC:
-    title: Using offline data to speed up reinforcement learning in procedurally generated environments
-    year: '2025'
     citations: 19
   -jrNzM816MMC:
     title: A survey on extremism analysis using natural language processing
@@ -866,6 +866,14 @@ papers:
     title: Extending the speed-constrained multi-objective PSO (SMPSO) with reference point based preference articulation
     year: '2018'
     citations: 16
+  xm0LlTxljI0C:
+    title: Big data analysis for industrial activity recognition using attention-inspired sequential temporal convolution network
+    year: '2024'
+    citations: 16
+  OP4eGU-M3BUC:
+    title: Return, diversification and risk in cryptocurrency portfolios using deep recurrent neural networks and multi-objective evolutionary algorithms
+    year: '2019'
+    citations: 16
   g8uWPOAv7ggC:
     title: A collaborative content moderation framework for toxicity detection based on multitask neural networks and conformal estimates of annotation disagreement
     year: '2025'
@@ -873,10 +881,6 @@ papers:
   nb7KW1ujOQ8C:
     title: An island grouping genetic algorithm for fuzzy partitioning problems
     year: '2014'
-    citations: 15
-  xm0LlTxljI0C:
-    title: Big data analysis for industrial activity recognition using attention-inspired sequential temporal convolution network
-    year: '2024'
     citations: 15
   7H_jS4BsgvYC:
     title: 'Can transformative AI shape a new age for our civilization?: Navigating between speculation and reality'
@@ -886,10 +890,6 @@ papers:
     title: On combining distributed joint source-channel-network coding and turbo equalization in multiple access relay networks
     year: '2007'
     citations: 15
-  4X0JR2_MtJMC:
-    title: On the design of hybrid bio‐inspired meta‐heuristics for complex multiattribute vehicle routing problems
-    year: '2020'
-    citations: 15
   BzfGm06jWhQC:
     title: On the transferability of knowledge among vehicle routing problems by using cellular evolutionary multitasking
     year: '2020'
@@ -898,14 +898,14 @@ papers:
     title: 'Padl: A modeling and deployment language for advanced analytical services'
     year: '2020'
     citations: 15
-  OP4eGU-M3BUC:
-    title: Return, diversification and risk in cryptocurrency portfolios using deep recurrent neural networks and multi-objective evolutionary algorithms
-    year: '2019'
-    citations: 15
   WbkHhVStYXYC:
     title: Semantic information fusion of linked open data and social big data for the creation of an extended corporate CRM database
     year: '2015'
     citations: 15
+  4X0JR2_MtJMC:
+    title: On the design of hybrid bio‐inspired meta‐heuristics for complex multiattribute vehicle routing problems
+    year: '2020'
+    citations: 14
   Azgs6IHzeyYC:
     title: A machine learning approach for the efficient estimation of ground-level air temperature in urban areas
     year: '2025'
@@ -942,6 +942,10 @@ papers:
     title: 'Transfer learning and online learning for traffic forecasting under different data availability conditions: Alternatives and pitfalls'
     year: '2020'
     citations: 14
+  Vno172sVVMwC:
+    title: 'LLM in the loop: A framework for contextualizing counterfactual segment perturbations in point clouds'
+    year: '2025'
+    citations: 14
   5Ul4iDaHHb8C:
     title: A harmony search approach for the selective pick-up and delivery problem with delayed drop-off
     year: '2015'
@@ -966,10 +970,6 @@ papers:
     title: Joint source-channel decoding of correlated sources over ISI channels
     year: '2005'
     citations: 13
-  Vno172sVVMwC:
-    title: 'LLM in the loop: A framework for contextualizing counterfactual segment perturbations in point clouds'
-    year: '2025'
-    citations: 13
   u-x6o8ySG0sC:
     title: Performance evaluation of H. 264/MPEG-4 Scalable Video Coding over IEEE 802.16 e networks
     year: '2009'
@@ -977,6 +977,10 @@ papers:
   FAceZFleit8C:
     title: Road traffic forecasting using neucube and dynamic evolving spiking neural networks
     year: '2018'
+    citations: 13
+  HE397vMXCloC:
+    title: A novel grouping coral reefs optimization algorithm for optimal mobile network deployment problems under electromagnetic pollution and capacity control criteria
+    year: '2016'
     citations: 13
   YohjEiUPhakC:
     title: A deep learning approach to device-free people counting from WiFi signals
@@ -989,10 +993,6 @@ papers:
   In6cVmBjs0IC:
     title: A multi-modal assessment framework for comparison of specialized deep learning and general-purpose large language models
     year: '2025'
-    citations: 12
-  HE397vMXCloC:
-    title: A novel grouping coral reefs optimization algorithm for optimal mobile network deployment problems under electromagnetic pollution and capacity control criteria
-    year: '2016'
     citations: 12
   uUvzmPk0f8oC:
     title: Explaining 3D Semantic Segmentation Through Generative AI‐Based Counterfactuals
@@ -1094,6 +1094,10 @@ papers:
     title: Range-free localization algorithm based on connectivity and motion
     year: '2014'
     citations: 10
+  eGYfIraVYiQC:
+    title: Guest editorial artificial intelligence and deep learning for intelligent and sustainable traffic and vehicle management (VANETs)
+    year: '2022'
+    citations: 10
   __bU50VfleQC:
     title: A graph-based methodology for the sensorless estimation of road traffic profiles
     year: '2023'
@@ -1109,10 +1113,6 @@ papers:
   geHnlv5EZngC:
     title: Design and Implementation of an Extended Corporate CRMDatabase System with Big Data Analytical Functionalities.
     year: '2015'
-    citations: 9
-  eGYfIraVYiQC:
-    title: Guest editorial artificial intelligence and deep learning for intelligent and sustainable traffic and vehicle management (VANETs)
-    year: '2022'
     citations: 9
   hSRAE-fF4OAC:
     title: Improving the urban accessibility of older pedestrians using multi-objective optimization
@@ -1738,6 +1738,10 @@ papers:
     title: Turbo joint source-channel coding of non-uniform memoryless sources in the bandwidth-limited regime
     year: '2010'
     citations: 2
+  l6Q3WhenKVUC:
+    title: Towards Robust Machine Learning Models for the Estimation of Mooring-Line Tension in Floating Wind Turbines under Unknown Sea Conditions
+    year: '2026'
+    citations: 2
   isU91gLudPYC:
     title: A Comparison of Modelling Approaches for the Long-term Estimation of Origin Destination Matrices in Bike Sharing Systems
     year: '2022'
@@ -1882,10 +1886,6 @@ papers:
     title: Swarm Intelligence–Based Fractional System Identification on Programmable Logic Controllers for Industrial Applications
     year: '2026'
     citations: 1
-  l6Q3WhenKVUC:
-    title: Towards Robust Machine Learning Models for the Estimation of Mooring-Line Tension in Floating Wind Turbines under Unknown Sea Conditions
-    year: '2026'
-    citations: 1
   43bX7VzcjpAC:
     title: 'Traveling Salesman Problem: A Prospective Review of Recent Research and New Results with Bio-Inspired Metaheuristics and Novelty Search'
     year: ''
@@ -1893,6 +1893,10 @@ papers:
   Fu2w8maKXqMC:
     title: Wireless Network Optimization for Massive V2I Data Collection using Multiobjective Harmony Search Heuristics
     year: '2017'
+    citations: 1
+  rqnDXT1GswoC:
+    title: 'Self-Supervised Cross-Sensor Spectral Image Fusion: A cross-domain multimodal reciprocal learning framework'
+    year: '2026'
     citations: 1
   M05iB0D1s5AC:
     title: 2012 Index IEEE Journal of Selected Topics in Signal Processing Vol. 6
@@ -2252,10 +2256,6 @@ papers:
     citations: 0
   u3T1itk59dMC:
     title: Robust Mooring Tension Estimation of Floating Structures Using Direct-Input Echo State Networks
-    year: '2026'
-    citations: 0
-  rqnDXT1GswoC:
-    title: 'Self-Supervised Cross-Sensor Spectral Image Fusion: A cross-domain multimodal reciprocal learning framework'
     year: '2026'
     citations: 0
   ClCfbGk0d_YC:

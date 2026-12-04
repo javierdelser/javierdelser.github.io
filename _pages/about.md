@@ -63,12 +63,12 @@ My research covers **Artificial Intelligence, Machine Learning and Deep Learning
 </div>
 
 <div class="row text-center mt-4 mb-4">
-  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right fa-lg mb-2 text-muted"></i><h3 class="mb-0">47,067</h3><small class="text-muted">citations<br>(Google Scholar)</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line fa-lg mb-2 text-muted"></i><h3 class="mb-0">76</h3><small class="text-muted">h-index<br>(i10-index: 273)</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right fa-lg mb-2 text-muted"></i><h3 class="mb-0">47,399</h3><small class="text-muted">citations<br>(Google Scholar)</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line fa-lg mb-2 text-muted"></i><h3 class="mb-0">76</h3><small class="text-muted">h-index<br>(i10-index: 274)</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-book-open fa-lg mb-2 text-muted"></i><h3 class="mb-0">237</h3><small class="text-muted">JCR journal articles</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-user-graduate fa-lg mb-2 text-muted"></i><h3 class="mb-0">20</h3><small class="text-muted">PhD theses supervised<br>(19 defended, 1 awaiting defence)</small></div>
 </div>
-<p class="text-center text-muted small">Citation metrics from <a href="https://scholar.google.com/citations?user=p_wY0zUAAAAJ" target="_blank">Google Scholar</a>, November 2026.</p>
+<p class="text-center text-muted small">Citation metrics from <a href="https://scholar.google.com/citations?user=p_wY0zUAAAAJ" target="_blank">Google Scholar</a>, December 2026.</p>
 
 <style>
   .affiliation-logos { gap: 3.5rem; }
@@ -90,6 +90,6 @@ My research covers **Artificial Intelligence, Machine Learning and Deep Learning
 - Member of [ELLIS](https://ellis.eu) (European Laboratory for Learning and Intelligent Systems), point of contact of TECNALIA for ELLIS, [CLAIRE](https://claire-ai.org) and [BDVA](https://www.bdva.eu), and IEEE Senior Member.
 - Director of the **TECNALIA Chair in Artificial Intelligence** at the University of Granada; Distinguished Visiting Professor at the University of Granada and Visiting Professor at BOKU University (Vienna, Austria).
 
-I earned my degree in Telecommunication Engineering at the University of the Basque Country (2003), a PhD in Control Engineering and Industrial Electronics (_Cum Laude_) at the University of Navarra (2006), and a second PhD in Information and Communication Technologies (_Cum Laude_, Extraordinary PhD Award) at the University of Alcalá (2013). I have authored more than 220 JCR-indexed journal articles and 230 conference contributions, supervised 20 doctoral theses (19 defended and one awaiting its defence), co-invented 9 patents, and taken part in more than 65 research projects and technology transfer contracts. I serve as Area Editor of _Information Fusion_ and Associate Editor of _Swarm and Evolutionary Computation_, _Cognitive Computation_ and _IEEE Transactions on Intelligent Transportation Systems_, and I was General Chair of IEEE ITSC 2023 (Bilbao).
+I earned my degree in Telecommunication Engineering at the University of the Basque Country (2003), a PhD in Control Engineering and Industrial Electronics (_Cum Laude_) at the University of Navarra (2006), and a second PhD in Information and Communication Technologies (_Cum Laude_, Extraordinary PhD Award) at the University of Alcalá (2013). I have authored 237 JCR-indexed journal articles and 228 conference contributions, supervised 20 doctoral theses (19 defended and one awaiting its defence), co-invented 9 patents, and taken part in 84 research projects and 22 technology transfer contracts. I serve as Area Editor of _Information Fusion_ and Associate Editor of _Swarm and Evolutionary Computation_, _Cognitive Computation_ and _IEEE Transactions on Intelligent Transportation Systems_, and I was General Chair of IEEE ITSC 2023 (Bilbao).
 
 More: [Publications]({{ '/publications/' | relative_url }}) · [Research]({{ '/research/' | relative_url }}) · [Projects]({{ '/projects/' | relative_url }}) · [Team]({{ '/team/' | relative_url }}) · [Awards]({{ '/awards/' | relative_url }}) · [Media]({{ '/press/' | relative_url }}) · [CV]({{ '/cv/' | relative_url }})
