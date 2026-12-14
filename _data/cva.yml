@@ -8,7 +8,7 @@
 # PRIVACY: the ID number, birth date and phone number are never stored here or published. The public PDF shows
 # "Available on request" in those mandatory fields; fill them in only in the private copy submitted to a call.
 
-completion_date: 04/12/2026
+completion_date: 14/12/2026
 
 personal:
   first_name: Javier
@@ -76,7 +76,7 @@ summary:
   - heading: Scientific output and impact.
     text: >-
       237 JCR-indexed journal articles (80% Q1 since 2021), 228 conference contributions, more than 8 book chapters and 6 edited books.
-      Google Scholar (04/12/2026): 47,399 citations (42,702 since 2021), h-index 76 (73 since 2021), i10-index 274 (223 since 2021).
+      Google Scholar (14/12/2026): 47,813 citations (43,098 since 2021), h-index 76 (73 since 2021), i10-index 274 (222 since 2021).
       Scopus (10/2026): 26,555 citations, h-index 59. Web of Science (10/2026): 20,262 citations, h-index 53.
       [Clarivate Highly Cited Researcher](https://clarivate.com/highly-cited-researchers/#list) in 2025 and 2026 (Computer Science; in
       2025, one of only two researchers in Spain in this category; 2026 list published 18/11/2026). Listed every year since 2021 among
@@ -121,7 +121,7 @@ summary:
 
 # Part C
 publications:
-  note: Selected for impact and relevance; Google Scholar citation counts as of 04/12/2026.
+  note: Selected for impact and relevance; Google Scholar citation counts as of 14/12/2026.
   items:
     - >-
       X. Xing, F. Shi, J. Huang, …, **J. Del Ser**, G. Yang (10/11). 2025. On the caveats of AI autophagy. _Nature Machine
@@ -129,37 +129,37 @@ publications:
     - >-
       L. Longo, M. Brcic, F. Cabitza, …, **J. Del Ser**, …, S. Stumpf (6/19). 2024. Explainable Artificial Intelligence (XAI) 2.0: A
       manifesto of open challenges and interdisciplinary research directions. _Information Fusion_, 106: 102301. DOI:
-      10.1016/j.inffus.2024.102301. Annual Best Paper Award 2025. Citations: 1,199.
+      10.1016/j.inffus.2024.102301. Annual Best Paper Award 2025. Citations: 1,220.
     - >-
       I. Triguero, D. Molina, J. Poyatos, **J. Del Ser**, F. Herrera. 2024. General Purpose Artificial Intelligence Systems (GPAIS):
       Properties, definition, taxonomy, societal implications and responsible governance. _Information Fusion_, 103: 102135. DOI:
-      10.1016/j.inffus.2023.102135. Citations: 196.
+      10.1016/j.inffus.2023.102135. Citations: 197.
     - >-
       **J. Del Ser**, A. Barredo-Arrieta, N. Díaz-Rodríguez, F. Herrera, A. Saranti, A. Holzinger. 2024. On generating trustworthy
-      counterfactual explanations. _Information Sciences_, 655: 119898. DOI: 10.1016/j.ins.2023.119898. Citations: 174.
+      counterfactual explanations. _Information Sciences_, 655: 119898. DOI: 10.1016/j.ins.2023.119898. Citations: 176.
     - >-
       N. Díaz-Rodríguez, **J. Del Ser**, M. Coeckelbergh, M. López de Prado, E. Herrera-Viedma, F. Herrera. 2023. Connecting the dots
       in trustworthy Artificial Intelligence: From AI principles, ethics, and key requirements to responsible AI systems and regulation.
-      _Information Fusion_, 99: 101896. DOI: 10.1016/j.inffus.2023.101896. Citations: 1,539.
+      _Information Fusion_, 99: 101896. DOI: 10.1016/j.inffus.2023.101896. Citations: 1,562.
     - >-
       S. Ali, T. Abuhmed, S. El-Sappagh, …, **J. Del Ser**, …, F. Herrera (8/10). 2023. Explainable Artificial Intelligence (XAI): What
       we know and what is left to attain Trustworthy Artificial Intelligence. _Information Fusion_, 99: 101805. DOI:
-      10.1016/j.inffus.2023.101805. Citations: 2,852.
+      10.1016/j.inffus.2023.101805. Citations: 2,899.
     - >-
       K. Muhammad, A. Ullah, J. Lloret, **J. Del Ser**, V. H. C. de Albuquerque. 2021. Deep learning for safe autonomous driving:
       Current challenges and future directions. _IEEE Transactions on Intelligent Transportation Systems_, 22(7): 4316–4336. DOI:
-      10.1109/TITS.2020.3032227. Citations: 1,000.
+      10.1109/TITS.2020.3032227. Citations: 1,001.
     - >-
       S. González, S. García, **J. Del Ser**, L. Rokach, F. Herrera. 2020. A practical tutorial on bagging and boosting based ensembles
       for machine learning: Algorithms, software tools, performance study, practical perspectives and opportunities. _Information
-      Fusion_, 64: 205–237. DOI: 10.1016/j.inffus.2020.07.007. Citations: 733.
+      Fusion_, 64: 205–237. DOI: 10.1016/j.inffus.2020.07.007. Citations: 736.
     - >-
       A. Barredo Arrieta, N. Díaz-Rodríguez, **J. Del Ser**, …, F. Herrera (3/12). 2020. Explainable Artificial Intelligence (XAI):
       Concepts, taxonomies, opportunities and challenges toward responsible AI. _Information Fusion_, 58: 82–115. DOI:
-      10.1016/j.inffus.2019.12.012. Citations: 19,061.
+      10.1016/j.inffus.2019.12.012. Citations: 19,313.
     - >-
       **J. Del Ser**, E. Osaba, D. Molina, …, F. Herrera (1/10). 2019. Bio-inspired computation: Where we stand and what’s next.
-      _Swarm and Evolutionary Computation_, 48: 220–250. DOI: 10.1016/j.swevo.2019.04.008. Citations: 717.
+      _Swarm and Evolutionary Computation_, 48: 220–250. DOI: 10.1016/j.swevo.2019.04.008. Citations: 731.
 
 conferences:
   items:

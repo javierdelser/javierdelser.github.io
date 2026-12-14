@@ -12,8 +12,8 @@ chart:
 <!-- _pages/publications.md -->
 
 <div class="row text-center mb-3">
-  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">47,399</h4><small class="text-muted">citations (Google Scholar)<br>42,702 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 274</h4><small class="text-muted">h-index / i10-index<br>73 / 223 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">47,813</h4><small class="text-muted">citations (Google Scholar)<br>43,098 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 274</h4><small class="text-muted">h-index / i10-index<br>73 / 222 since 2021</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">237</h4><small class="text-muted">JCR articles<br>80% Q1 since 2021</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-people-group mb-2 text-muted"></i><h4 class="mb-0">228</h4><small class="text-muted">conference contributions</small></div>
 </div>
@@ -26,7 +26,7 @@ chart:
   document.addEventListener("DOMContentLoaded", () => {
     const el = document.getElementById("citations-chart");
     if (!el || typeof Chart === "undefined") return;
-    new Chart(el, {"type": "bar", "data": {"labels": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "datasets": [{"label": "Citations per year (Google Scholar)", "data": [125, 145, 194, 257, 375, 416, 798, 1632, 3039, 4239, 5599, 7809, 10601, 11191], "backgroundColor": "#2f5ba8", "borderColor": "#1f3a6e", "borderWidth": 1, "borderRadius": 3}]}, "options": {"plugins": {"legend": {"display": false}}, "scales": {"y": {"beginAtZero": true, "ticks": {"precision": 0}}}, "maintainAspectRatio": false}});
+    new Chart(el, {"type": "bar", "data": {"labels": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "datasets": [{"label": "Citations per year (Google Scholar)", "data": [126, 144, 194, 257, 381, 417, 795, 1619, 3031, 4232, 5600, 7798, 10611, 11580], "backgroundColor": "#2f5ba8", "borderColor": "#1f3a6e", "borderWidth": 1, "borderRadius": 3}]}, "options": {"plugins": {"legend": {"display": false}}, "scales": {"y": {"beginAtZero": true, "ticks": {"precision": 0}}}, "maintainAspectRatio": false}});
   });
 </script>
 
