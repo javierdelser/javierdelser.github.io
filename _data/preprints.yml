@@ -45,3 +45,11 @@
   authors: "Nicolas Rodríguez, Daniel Molina-Pérez, Antonio J. Nebro, Javier Del Ser, Carlos A. Coello Coello"
 - title: "ssbroyden-optimistix: A package for the self-scaled Broyden family of quasi-Newton methods in JAX, for scientific machine learning"
   authors: "Ivan Bioli, Mikel Mendibe, Javier Del Ser, Giancarlo Sangalli"
+# Submitted to journals (December 2026).
+- title: "Multi-Class Unsupervised Anomaly Detection via Grouped Sparse Dictionary Bottleneck and Contextual Mask Attention"
+  authors: "Peng Tang, Qingdong He, Javier Del Ser, Yuxuan Cai, Shao Xiang, Tingcheng Li, Yang Nan"
+# Full author list pending: replace this line once it is known.
+- title: "PPG-CLIP: Toward Interpretable and Scalable Cardiac Diagnosis via Language-Aligned Photoplethysmography Representations"
+  authors: "With Yang Nan, Javier Del Ser and others"
+- title: "An Explainable Temporal Graph Learning Framework for Human-AI Decision Systems"
+  authors: "Mengye Lu, Peng Zhu, Khan Muhammad, Javier Del Ser, Shuai Wang, Shuai Liu"
