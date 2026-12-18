@@ -66,6 +66,7 @@ toc:
 I have served on the organizing committees of more than 100 conferences and workshops. Selected roles:
 
 - **General Chair**: IEEE International Conference on Intelligent Transportation Systems (**ITSC 2023**, Bilbao), 12th International Symposium on Intelligent Distributed Computing (**IDC 2018**, Bilbao), 3rd International Conference on Harmony Search Algorithm (**ICHSA 2017**, Bilbao), 3rd ICST International Conference on Mobile Lightweight Wireless Systems (**MOBILIGHT 2011**, Bilbao).
+- **Applied Data Science Track Co-Chair** (with Barbara Hammer): European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases ([**ECML PKDD 2027**](https://ecmlpkdd.org/2027/), Eindhoven, The Netherlands).
 - **Technical Program Co-Chair**: IEEE ITSC 2018; CAEPIA 2018 (Spanish Association for Artificial Intelligence).
 - **General Co-Chair**: 1st BCAM International Workshop on Multiphysics, Multiscale and Optimization Problems (2010).
 - **International Scientific Committee**: 2nd International Conference on Harmony Search Algorithm (ICHSA 2015).
