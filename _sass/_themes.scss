@@ -411,3 +411,8 @@ blockquote.research-statement {
   margin: 0.5rem 0 1.5rem;
   border-radius: 4px;
 }
+
+// Keep each item of the navbar dropdown menus on a single line
+.navbar .dropdown-menu .dropdown-item {
+  white-space: nowrap;
+}

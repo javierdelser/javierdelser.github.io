@@ -358,7 +358,7 @@ def build_html
     ["Research groups, supervision and collaborators", team_html],
     ["Teaching", page_article("teaching")],
     ["Talks, editorial work and professional service", page_article("service")],
-    ["Software", software_html],
+    ["Software & Datasets", software_html],
     ["Media and outreach", page_article("press")],
     ["News", page_article("news")],
     ["Languages", cvs["Languages"]],

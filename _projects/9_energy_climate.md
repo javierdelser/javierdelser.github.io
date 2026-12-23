@@ -19,7 +19,7 @@ This application domain runs through my whole career:
 
 - **Optimization**: bio-inspired optimization of wind farm layouts, microgrid topologies and battery scheduling.
 - **Monitoring energy systems from data**: non-technical losses and anomalous consumption in smart-meter data, non-intrusive load monitoring, phase balancing in low-voltage networks and cyberattack detection in SCADA systems.
-- **Renewable assets** (current work): floating offshore wind turbines, wind turbine operation and photovoltaic degradation, where uncertainty quantification and self-supervised learning are essential. Ongoing doctoral theses address photovoltaic systems (Sandra Riaño), offshore renewable energy devices (Maximilian Kammerling) and urban energy communities (Asel Villanueva).
+- **Renewable assets** (current work): floating offshore wind turbines, wind turbine operation and photovoltaic degradation, where uncertainty quantification and self-supervised learning are essential. Artificial intelligence and data fusion for the operation and maintenance of photovoltaic plants are the subject of the Horizon Europe project [SUPERNOVA](https://cordis.europa.eu/project/id/101146883) (2024–2027). Ongoing doctoral theses address photovoltaic systems (Sandra Riaño), offshore renewable energy devices (Maximilian Kämmerling) and urban energy communities (Asel Villanueva).
 
 With Sancho Salcedo-Sanz (University of Alcalá) I have worked on wind and energy-demand prediction and on machine learning for climate science, from persistence in complex systems to extreme atmospheric events. With David Pardo (BCAM / EHU) I have worked on deep learning for the inversion of borehole resistivity measurements in geosteering.
 

@@ -9,7 +9,7 @@ children:
     permalink: /service/
   - title: Teaching
     permalink: /teaching/
-  - title: Software
+  - title: Software & Datasets
     permalink: /repositories/
   - title: Life & Sport
     permalink: /life/

@@ -808,6 +808,13 @@ li2023largekernel:
   jcr_year: 2024
   jif: 4.3
   quartile: Q2
+li2023region:
+  categories:
+  - name: Computer Science, Artificial Intelligence
+    quartile: Q2
+  jcr_year: 2023
+  jif: 4.5
+  quartile: Q2
 liu2022scale:
   categories:
   - name: Statistics & Probability
@@ -908,6 +915,13 @@ luzon2024tutorial:
   jif: 19.2
   quartile: Q1
   source: https://www.ieee-jas.net/news/index_tabliod_en/3d2adcbe-8e2c-4852-b8c8-4360ef04c72a_en.htm
+maciag2021unsupervised:
+  categories:
+  - name: Computer Science, Artificial Intelligence
+    quartile: Q1
+  jcr_year: 2021
+  jif: 9.657
+  quartile: Q1
 maciag2023effective:
   categories:
   - name: Computer Science, Interdisciplinary Applications

@@ -13,6 +13,8 @@ nav_order: 6
 | :-------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 2026      | Appointed to the **Scientific Panel of independent experts** advising the European Commission on implementing the EU AI Act (one of 60 members).                                   |
 | 2026      | **Highly Cited Researcher**, Clarivate: included again in the [list](https://clarivate.com/highly-cited-researchers/#list) for the second consecutive year.                        |
+| 2026      | **Highly Ranked Scholar**, [ScholarGPS](https://scholargps.com/scholars/49534980440512): ranked #3,982 among scholars in all fields (ScholarGPS ID 49534980440512).                |
+| 2026      | Leading scientist in **Computer Science**, [Research.com](https://research.com/u/javier-del-ser): ranked 44th in Spain and 3,435th worldwide.                                      |
 | 2025      | **Highly Cited Researcher**, Clarivate (Computer Science): top 0.1% of researchers worldwide and one of two researchers in Spain in this category.                                 |
 | 2021–2026 | Listed every year among the **top 2% most influential researchers in Artificial Intelligence** (Stanford University / Elsevier), in both the single-year and career-long editions. |
 | 2023      | **BRTA Prize for the Best Research Trajectory**, Basque Research and Technology Alliance (among more than 3,400 researchers).                                                      |

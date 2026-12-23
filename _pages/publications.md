@@ -12,10 +12,10 @@ chart:
 <!-- _pages/publications.md -->
 
 <div class="row text-center mb-3">
-  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">47,813</h4><small class="text-muted">citations (Google Scholar)<br>43,098 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 274</h4><small class="text-muted">h-index / i10-index<br>73 / 222 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">237</h4><small class="text-muted">JCR articles<br>80% Q1 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-people-group mb-2 text-muted"></i><h4 class="mb-0">228</h4><small class="text-muted">conference contributions</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">48,258</h4><small class="text-muted">citations (Google Scholar)<br>43,489 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 274</h4><small class="text-muted">h-index / i10-index<br>73 / 221 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">239</h4><small class="text-muted">JCR articles<br>80% Q1 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-people-group mb-2 text-muted"></i><h4 class="mb-0">229</h4><small class="text-muted">conference contributions</small></div>
 </div>
 
 <div class="mb-2" style="position: relative; height: 320px">
@@ -26,7 +26,7 @@ chart:
   document.addEventListener("DOMContentLoaded", () => {
     const el = document.getElementById("citations-chart");
     if (!el || typeof Chart === "undefined") return;
-    new Chart(el, {"type": "bar", "data": {"labels": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "datasets": [{"label": "Citations per year (Google Scholar)", "data": [126, 144, 194, 257, 381, 417, 795, 1619, 3031, 4232, 5600, 7798, 10611, 11580], "backgroundColor": "#2f5ba8", "borderColor": "#1f3a6e", "borderWidth": 1, "borderRadius": 3}]}, "options": {"plugins": {"legend": {"display": false}}, "scales": {"y": {"beginAtZero": true, "ticks": {"precision": 0}}}, "maintainAspectRatio": false}});
+    new Chart(el, {"type": "bar", "data": {"labels": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"], "datasets": [{"label": "Citations per year (Google Scholar)", "data": [125, 144, 194, 257, 381, 418, 796, 1618, 3031, 4236, 5612, 7814, 10426, 12104], "backgroundColor": "#2f5ba8", "borderColor": "#1f3a6e", "borderWidth": 1, "borderRadius": 3}]}, "options": {"plugins": {"legend": {"display": false}}, "scales": {"y": {"beginAtZero": true, "ticks": {"precision": 0}}}, "maintainAspectRatio": false}});
   });
 </script>
 
@@ -34,6 +34,8 @@ chart:
 Citations per year according to <a href="https://scholar.google.com/citations?user=p_wY0zUAAAAJ" target="_blank">Google Scholar</a> (retrieved December 2026; 2026 is a partial year).
 Per-paper citation counts are shown as Google Scholar badges next to each publication.
 Other databases (October 2026): Scopus 26,555 citations, h-index 59; Web of Science 20,262 citations, h-index 53.
+Rankings: <a href="https://scholargps.com/scholars/49534980440512" target="_blank">ScholarGPS</a> Highly Ranked Scholar (#3,982 in all fields);
+<a href="https://research.com/u/javier-del-ser" target="_blank">Research.com</a> leading scientist in Computer Science (44th in Spain, 3,435th worldwide).
 Profiles:
 <a href="https://scholar.google.com/citations?user=p_wY0zUAAAAJ" target="_blank">Google Scholar</a> ·
 <a href="https://orcid.org/0000-0002-1260-9775" target="_blank">ORCID</a> ·

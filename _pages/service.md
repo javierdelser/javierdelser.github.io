@@ -12,6 +12,7 @@ toc:
 
 - **Scientific Panel of independent experts on AI**, advising the European Commission on implementing the **EU AI Act** (one of 60 members, 2026).
 - Member of the **Board of Governors** of [AEPIA](https://www.aepia.org/), the Spanish Association for Artificial Intelligence (elected November 2026).
+- Member of the **Future Trends Forum** think tank of the [Fundación Innovación Bankinter](https://www.fundacionbankinter.org/expertos/javier-del-ser/), contributing expertise on applied, trustworthy and responsible artificial intelligence.
 - Member of the expert team that drafted the **Spanish R&D&I Strategy in Artificial Intelligence** for the Government of Spain (2019).
 - Expert consulted in [The Millennium Project](https://www.millennium-project.org/transition-from-artificial-narrow-to-artificial-general-intelligence-governance/) international study on the **transition from Artificial Narrow to Artificial General Intelligence governance** (AGI experts and thought leaders, Phase 1).
 - Coordinator of the research plan for the telecommunications sector in the **National Strategic R&D Plan of the Government of Colombia** (2012–2013).

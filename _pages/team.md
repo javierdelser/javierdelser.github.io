@@ -26,7 +26,7 @@ My research is carried out within two research structures, one in a technology c
   <div class="col-md-4 mb-3">
     <div class="card h-100 p-3 text-center" style="display: flex; flex-direction: column; align-items: center">
       <i class="fa-solid fa-square-root-variable fa-2x mb-2" style="color: var(--global-theme-color)"></i>
-      <h5 class="mb-1" style="min-height: 1.5em"><a href="#mathmode-upvehu">MATHMODE</a></h5>
+      <h5 class="mb-1" style="min-height: 1.5em"><a href="#mathmode-ehu">MATHMODE</a></h5>
       <small class="text-muted" style="min-height: 2.6em; display: block">EHU · Group of Excellence (A), Basque Government</small>
       <div style="margin-top: auto; padding-top: 0.6rem">
         <span class="role-badge">Distinguished Researcher</span>
@@ -86,7 +86,7 @@ The **[AI unit](https://scienceportal.tecnalia.com/p/en/organisations/ai)** is o
 
 Related initiatives: the [TECNALIA Chair in Artificial Intelligence](https://canal.ugr.es/noticia/catedra-tecnalia-inteligencia-artificial-ugr/) at the University of Granada (with Prof. Francisco Herrera and Prof. Óscar Cordón), and TECNALIA's participation in [ELLIS](https://ellis.eu), [CLAIRE](https://claire-ai.org) and [BDVA](https://www.bdva.eu), for which I am the point of contact.
 
-### <a id="mathmode-upvehu"></a><i class="fa-solid fa-square-root-variable"></i> MATHMODE · EHU
+### <a id="mathmode-ehu"></a><i class="fa-solid fa-square-root-variable"></i> MATHMODE · EHU
 
 The **Group on Applied Mathematical Modeling, Statistics, and Optimization ([MATHMODE](https://www.mathmode.science/))** is based in the Department of Mathematics of the Faculty of Science and Technology of the University of the Basque Country (EHU). It is recognised as a **Research Group of Excellence (A)** by the Basque Government and is funded as a consolidated research group (IT1294-19, IT1456-22 and IT1866-26). I have been a senior researcher of the group since 2019, working on its applied AI research line.
 
@@ -130,22 +130,24 @@ Its goals are to **develop knowledge** in applied mathematics, AI, statistics an
 
 I have supervised **20 doctoral theses**: 19 have already been defended, all graded _Sobresaliente Cum Laude_, and the 20th (María Arostegi) has been deposited and is awaiting its defence date. Two of them received the **Extraordinary PhD Award**, and many earned the International Doctorate mention. I am currently supervising 10 more, mainly in the doctoral programmes of the University of the Basque Country (EHU), several of them industrial doctorates co-funded by the Basque Government's BIKAINTEK programme. Many of my former students now hold research and leadership positions at TECNALIA, at universities, and at companies such as IKUSI, INDRA and DYNICON.
 
+Five of my doctoral students (Alejandro Barredo Arrieta, Alain Andrés Fernández, Eric L. Manibardo, Aitor Martínez-Seras and Maximilian Kämmerling) have been funded by [grants of the Basque Government's BIKAINTEK programme]({{ '/projects/' | relative_url }}#-doctoral-grants).
+
 > **Prospective students and postdocs.** If you are interested in trustworthy AI, AI safety, open-world learning, neuromorphic computing or evolutionary machine learning, feel free to contact me by email with your CV and a short statement of research interests. Positions are usually advertised through TECNALIA, EHU, the JRL-A2I and Marie Skłodowska-Curie networks such as IN-DEEP.
 
 ### <i class="fa-solid fa-hourglass-half"></i> Doctoral theses in progress
 
-| Student                    | Thesis                                                                                                                                 | Programme / University                | Timeline      |
-| :------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------ | :------------ |
-| Sonia Bilbao-Arechabala    | Advances in the Design of New Intelligent Natural Language Processing Models                                                           | Language Analysis and Processing, EHU | since 2023    |
-| Sandra Riaño Fernández     | New Signal Processing and Machine Learning Techniques for the Intelligent Operation and Predictive Maintenance of Photovoltaic Systems | Mobile Network ICT, EHU               | since 2023    |
-| Maximilian Kammerling      | Data-Driven Models to Support Predictive Maintenance of Offshore Renewable Energy Devices                                              | Mobile Network ICT, EHU               | since 2023    |
-| Mikel Mendibe Abarrategi   | Uncertainty-Aware Deep Learning for Parametric PDEs Modelling Tumor Growth                                                             | Mobile Network ICT, EHU               | since 2024    |
-| Unai Ruiz-Gonzalez         | Open-Ended Learning Harnessing the Latent Knowledge of Foundational Models                                                             | Mobile Network ICT, EHU               | since 2024    |
-| Asel Villanueva Merino     | Artificial Intelligence and Digital Twins for the Multi-Objective Optimization of Urban Energy Communities                             | Mobile Network ICT, EHU               | —             |
-| Unai Orive Mugica          | Title to be registered                                                                                                                 | Mobile Network ICT, EHU               | —             |
-| Guillermo Villate-Castillo | Towards Reliable Toxicity Detection and Mitigation for AI Alignment                                                                    | University of Deusto                  | expected 2027 |
-| Erik B. Terres-Escudero    | Biologically Plausible Neural Networks: New Approaches and Applications                                                                | University of Deusto                  | expected 2027 |
-| David Zamora Arranz        | Design, Implementation and Validation of Machine Learning Models on Legacy Devices with Limited Capabilities                           | University of Deusto                  | expected 2027 |
+| Student                    | Thesis                                                                                                                                                                                                                    | Programme / University                | Timeline      |
+| :------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------ | :------------ |
+| Sonia Bilbao-Arechabala    | Advances in the Design of New Intelligent Natural Language Processing Models                                                                                                                                              | Language Analysis and Processing, EHU | since 2023    |
+| Sandra Riaño Fernández     | New Signal Processing and Machine Learning Techniques for the Intelligent Operation and Predictive Maintenance of Photovoltaic Systems (linked to the CDTI project [SUNRISE PV](https://magtel.es/proyectos/sunrise-pv/)) | Mobile Network ICT, EHU               | since 2023    |
+| Maximilian Kämmerling      | Data-Driven Models to Support Predictive Maintenance of Offshore Renewable Energy Devices                                                                                                                                 | Mobile Network ICT, EHU               | since 2023    |
+| Mikel Mendibe Abarrategi   | Uncertainty-Aware Deep Learning for Parametric PDEs Modelling Tumor Growth                                                                                                                                                | Mobile Network ICT, EHU               | since 2024    |
+| Unai Ruiz-Gonzalez         | Open-Ended Learning Harnessing the Latent Knowledge of Foundational Models                                                                                                                                                | Mobile Network ICT, EHU               | since 2024    |
+| Asel Villanueva Merino     | Artificial Intelligence and Digital Twins for the Multi-Objective Optimization of Urban Energy Communities                                                                                                                | Mobile Network ICT, EHU               | —             |
+| Unai Orive Mugica          | Title to be registered                                                                                                                                                                                                    | Mobile Network ICT, EHU               | —             |
+| Guillermo Villate-Castillo | Towards Reliable Toxicity Detection and Mitigation for AI Alignment                                                                                                                                                       | University of Deusto                  | expected 2027 |
+| Erik B. Terres-Escudero    | Biologically Plausible Neural Networks: New Approaches and Applications                                                                                                                                                   | University of Deusto                  | expected 2027 |
+| David Zamora Arranz        | Design, Implementation and Validation of Machine Learning Models on Legacy Devices with Limited Capabilities                                                                                                              | University of Deusto                  | expected 2027 |
 
 ### <i class="fa-solid fa-scroll"></i> Completed doctoral theses
 
@@ -155,7 +157,7 @@ I have supervised **20 doctoral theses**: 19 have already been defended, all gra
 | :------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------- | :------------------------- | :-------------------------------------------------------------- |
 | María Arostegi Pérez      | Data Streams with Concept Drift and Extreme Verification Latency: From Incremental Learning to Open-Set Recognition                                                             | EHU                    | deposited, defence pending | —                                                               |
 | Aitor Martínez-Seras      | Out-of-Distribution Detection in Open-World Machine Learning: New Algorithms, Learning Scenarios, and Pathways towards Safe Artificial Intelligence (with Pablo García-Bringas) | Univ. Deusto           | 2024                       | Cum Laude                                                       |
-| Iñigo Delgado Enales      | Advanced Optimization and Data Modeling Techniques to Improve Accessibility and Thermal Comfort in Urban Planning                                                               | EHU                    | 2024                       | Cum Laude                                                       |
+| Iñigo Delgado Enales      | Advanced Optimization and Data Modeling Techniques to Improve Accessibility and Thermal Comfort in Urban Planning (results protected by patent application EP22382426.9)        | EHU                    | 2024                       | Cum Laude                                                       |
 | Javier Sánchez Cubillo    | Improving the Perception System of Mobile Robots in Complex Tasks with Machine Learning Models for Object Detection and Classification                                          | EHU                    | 2024                       | Cum Laude                                                       |
 | Eric L. Manibardo         | Beyond Short-Term Traffic Forecasting Models: Navigating Through Data Availability Constraints                                                                                  | EHU                    | 2024                       | Cum Laude, International Doctorate, Industrial Doctorate        |
 | Alain Andrés Fernández    | Intrinsic Motivation Mechanisms for a Better Sample Efficiency in Deep Reinforcement Learning Applied to Scenarios with Sparse Rewards                                          | EHU                    | 2023                       | Cum Laude, International Doctorate                              |
@@ -300,7 +302,7 @@ Other international collaborators include Heye Zhang (Sun Yat-sen University), I
 
 ### <i class="fa-solid fa-location-dot"></i> Main collaborators in Spain
 
-Besides my colleagues at TECNALIA Core AI and [MATHMODE](#mathmode-upvehu) (see above), I work closely with:
+Besides my colleagues at TECNALIA Core AI and [MATHMODE](#mathmode-ehu) (see above), I work closely with:
 
 - **University of the Basque Country (EHU)**: Miren Nekane Bilbao, Jon Ander Rivera, Yoseba K. Penya and Aitziber Atutxa.
 - **BCAM and Ikerbasque**: Aritz Pérez, Matteo Croci, Ana Fernández-Navamuel and Tomás Teijeiro.
