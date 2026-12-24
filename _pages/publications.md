@@ -12,9 +12,9 @@ chart:
 <!-- _pages/publications.md -->
 
 <div class="row text-center mb-3">
-  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">48,258</h4><small class="text-muted">citations (Google Scholar)<br>43,489 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 274</h4><small class="text-muted">h-index / i10-index<br>73 / 221 since 2021</small></div>
-  <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">239</h4><small class="text-muted">JCR articles<br>80% Q1 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-quote-right mb-2 text-muted"></i><h4 class="mb-0">48,296</h4><small class="text-muted">citations (Google Scholar)<br>43,523 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-chart-line mb-2 text-muted"></i><h4 class="mb-0">76 / 275</h4><small class="text-muted">h-index / i10-index<br>73 / 222 since 2021</small></div>
+  <div class="col-6 col-md-3"><i class="fa-solid fa-book-open mb-2 text-muted"></i><h4 class="mb-0">240</h4><small class="text-muted">JCR articles<br>79% Q1 since 2021</small></div>
   <div class="col-6 col-md-3"><i class="fa-solid fa-people-group mb-2 text-muted"></i><h4 class="mb-0">229</h4><small class="text-muted">conference contributions</small></div>
 </div>
 

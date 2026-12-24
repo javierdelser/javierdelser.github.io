@@ -132,6 +132,8 @@ I have supervised **20 doctoral theses**: 19 have already been defended, all gra
 
 Five of my doctoral students (Alejandro Barredo Arrieta, Alain Andrés Fernández, Eric L. Manibardo, Aitor Martínez-Seras and Maximilian Kämmerling) have been funded by [grants of the Basque Government's BIKAINTEK programme]({{ '/projects/' | relative_url }}#-doctoral-grants).
 
+I have also supervised several visiting pre- and postdoctoral researchers, including Luca Serfilippi, Mostafa Shahriari, Piotr S. Maciąg, Ivan Bioli, Shima Baharlouei, Askold Vilkha and Giovanni Candido, among others.
+
 > **Prospective students and postdocs.** If you are interested in trustworthy AI, AI safety, open-world learning, neuromorphic computing or evolutionary machine learning, feel free to contact me by email with your CV and a short statement of research interests. Positions are usually advertised through TECNALIA, EHU, the JRL-A2I and Marie Skłodowska-Curie networks such as IN-DEEP.
 
 ### <i class="fa-solid fa-hourglass-half"></i> Doctoral theses in progress

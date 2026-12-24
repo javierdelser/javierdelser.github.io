@@ -353,6 +353,14 @@ diezolivan2021adaptive:
   jcr_year: 2021
   jif: 11.648
   quartile: Q1
+dong2023diagnostic:
+  categories:
+  - name: Cardiac & Cardiovascular Systems
+    quartile: Q2
+  jcr_year: 2023
+  jif: 2.8
+  quartile: Q2
+  source: author (JCR 2023, 79/222 in Cardiac & Cardiovascular Systems)
 elola2017hybridizing:
   categories:
   - name: Computer Science, Interdisciplinary Applications

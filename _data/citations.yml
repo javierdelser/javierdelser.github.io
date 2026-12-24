@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-23'
+  last_updated: '2026-12-24'
   source: https://scholar.google.com/citations?user=p_wY0zUAAAAJ
 papers:
   ZzlSgRqYykMC:
@@ -869,6 +869,10 @@ papers:
   _axFR9aDTf0C:
     title: Extending the speed-constrained multi-objective PSO (SMPSO) with reference point based preference articulation
     year: '2018'
+    citations: 16
+  8uzoZH4hB9AC:
+    title: Diagnostic performance of IVUS-FFR analysis based on generative adversarial network and bifurcation fractal law for assessing myocardial ischemia
+    year: '2023'
     citations: 16
   OP4eGU-M3BUC:
     title: Return, diversification and risk in cryptocurrency portfolios using deep recurrent neural networks and multi-objective evolutionary algorithms

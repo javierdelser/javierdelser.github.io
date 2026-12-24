@@ -339,3 +339,12 @@
   quartile: Q3
   categories:
     - { name: Linguistics, quartile: Q3 }
+
+# Values provided by the author (December 2026)
+- journal: Frontiers in Cardiovascular Medicine
+  jcr_year: 2023
+  jif: 2.8
+  quartile: Q2
+  categories: # rank 79/222 in the 2023 JCR
+    - { name: Cardiac & Cardiovascular Systems, quartile: Q2 }
+  source: author (JCR 2023, 79/222 in Cardiac & Cardiovascular Systems)

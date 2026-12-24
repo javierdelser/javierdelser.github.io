@@ -16,7 +16,7 @@ toc:
 - Member of the expert team that drafted the **Spanish R&D&I Strategy in Artificial Intelligence** for the Government of Spain (2019).
 - Expert consulted in [The Millennium Project](https://www.millennium-project.org/transition-from-artificial-narrow-to-artificial-general-intelligence-governance/) international study on the **transition from Artificial Narrow to Artificial General Intelligence governance** (AGI experts and thought leaders, Phase 1).
 - Coordinator of the research plan for the telecommunications sector in the **National Strategic R&D Plan of the Government of Colombia** (2012–2013).
-- Individual supporter and TECNALIA point of contact for **ELLIS** (European Laboratory for Learning and Intelligent Systems), **CLAIRE** (Confederation of Laboratories for AI Research in Europe) and **BDVA** (Big Data Value Association). Former elected member of the Steering Board of the **Net!Works** European Technology Platform (2012) and of the IASTED Technical Committee on Telecommunications.
+- Individual supporter and TECNALIA point of contact for **ELLIS** (European Laboratory for Learning and Intelligent Systems), **CLAIRE** (Confederation of Laboratories for AI Research in Europe) and **BDVA** (Big Data Value Association), and representative of TECNALIA in [RETEVI](http://www.retevi.es/), the Spanish Thematic Network on Intelligent Vehicles. Former elected member of the Steering Board of the **Net!Works** European Technology Platform (2012) and of the IASTED Technical Committee on Telecommunications.
 
 ## <i class="fa-solid fa-microphone"></i> Keynotes and invited talks
 

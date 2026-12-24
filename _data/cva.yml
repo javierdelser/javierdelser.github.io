@@ -8,7 +8,7 @@
 # PRIVACY: the ID number, birth date and phone number are never stored here or published. The public PDF shows
 # "Available on request" in those mandatory fields; fill them in only in the private copy submitted to a call.
 
-completion_date: 23/12/2026
+completion_date: 24/12/2026
 
 personal:
   first_name: Javier
@@ -75,15 +75,15 @@ summary:
       Annual Best Paper Award 2025).
   - heading: Scientific output and impact.
     text: >-
-      239 JCR-indexed journal articles (80% Q1 since 2021), 229 conference contributions, more than 8 book chapters and 6 edited books.
-      Google Scholar (23/12/2026): 48,258 citations (43,489 since 2021), h-index 76 (73 since 2021), i10-index 274 (221 since 2021).
+      240 JCR-indexed journal articles (79% Q1 since 2021), 229 conference contributions, more than 8 book chapters and 6 edited books.
+      Google Scholar (24/12/2026): 48,296 citations (43,523 since 2021), h-index 76 (73 since 2021), i10-index 275 (222 since 2021).
       Scopus (10/2026): 26,555 citations, h-index 59. Web of Science (10/2026): 20,262 citations, h-index 53.
       [Clarivate Highly Cited Researcher](https://clarivate.com/highly-cited-researchers/#list) in 2025 and 2026 (Computer Science; in
       2025, one of only two researchers in Spain in this category; 2026 list published 18/11/2026). Listed every year since 2021 among
       the top 2% most influential researchers in AI (Stanford/Elsevier, single-year and career-long editions).
   - heading: Funding, leadership and international collaboration.
     text: >-
-      I have participated in 84 research projects (31 international; PI of 20) and 22 contracts with companies (PI of 6). I currently
+      I have participated in 95 research projects (36 international; PI of 20) and 23 contracts with companies (PI of 6). I currently
       lead, as PI and coordinator, the EGOK-IA consortium (Basque Government, ELKARTEK programme, 2026–2027), and I
       participate with EHU in the Horizon Europe MSCA Staff Exchanges network MOST-PINN (2026–2030) on physics-informed neural networks.
       I completed research stays in Finland and the USA. I am one of the 60 members of the
@@ -181,7 +181,7 @@ conferences:
 
 projects:
   note: >-
-    Overall: 84 research projects (53 national/regional, 31 international), 20 of them as PI (16 and 4, respectively). Most relevant
+    Overall: 95 research projects (59 national/regional, 36 international), 20 of them as PI (16 and 4, respectively). Most relevant
     ones (status: all funded):
   items:
     - >-

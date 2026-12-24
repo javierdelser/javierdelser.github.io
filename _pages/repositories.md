@@ -134,13 +134,6 @@ As part of my commitment to open science and reproducible research, my collabora
       <p class="card-text small mb-0"><a href="https://github.com/tanveer-hussain/DeepRes-Video-Summarization" target="_blank">Data and code (GitHub)</a> · <a href="https://doi.org/10.1109/TII.2019.2960536" target="_blank">Paper</a> · <i>IEEE Transactions on Industrial Informatics</i>, 2020</p>
     </div>
   </div>
-  <div class="col-md-6 mb-3">
-    <div class="card h-100 p-3">
-      <h5 class="card-title"><i class="fa-solid fa-circle-nodes"></i> <a href="https://jrlab.science/software/" target="_blank">Weighted Network Instances for Community Partition</a></h5>
-      <p class="card-text small text-muted mb-2">2019–2020 · Graph learning · Evolutionary computation</p>
-      <p class="card-text">A collection of weighted directed network instances for benchmarking community detection algorithms based on bio-inspired optimization. Available for research use, provided the associated publication is cited.</p>
-      <p class="card-text small mb-0"><a href="https://jrlab.science/software/" target="_blank">Dataset (JRL repository)</a> · <a href="https://doi.org/10.1016/j.asoc.2019.106010" target="_blank">Paper</a> · <i>Applied Soft Computing</i>, 2020</p>
-    </div>
   </div>
   <div class="col-md-6 mb-3">
     <div class="card h-100 p-3">
