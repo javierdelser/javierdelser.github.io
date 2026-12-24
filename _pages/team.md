@@ -151,6 +151,10 @@ I have also supervised several visiting pre- and postdoctoral researchers, inclu
 | Erik B. Terres-Escudero    | Biologically Plausible Neural Networks: New Approaches and Applications                                                                                                                                                   | University of Deusto                  | expected 2027 |
 | David Zamora Arranz        | Design, Implementation and Validation of Machine Learning Models on Legacy Devices with Limited Capabilities                                                                                                              | University of Deusto                  | expected 2027 |
 
+### <i class="fa-solid fa-people-arrows"></i> External doctoral advising
+
+I also advise three doctoral students at [BOKU University](https://boku.ac.at/en/) (Vienna): **Džemail Rožajac**, **Stefan Schweng** and **Christina Bornberg**. This is not a formal co-supervision: I help define their research lines and take part in their publications. They are therefore not counted among the doctoral theses I supervise.
+
 ### <i class="fa-solid fa-scroll"></i> Completed doctoral theses
 
 19 defended theses and one deposited thesis awaiting its defence date.

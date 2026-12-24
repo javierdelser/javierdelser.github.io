@@ -83,7 +83,7 @@ summary:
       the top 2% most influential researchers in AI (Stanford/Elsevier, single-year and career-long editions).
   - heading: Funding, leadership and international collaboration.
     text: >-
-      I have participated in 95 research projects (36 international; PI of 20) and 23 contracts with companies (PI of 6). I currently
+      I have participated in 96 research projects (37 international; PI of 20) and 23 contracts with companies (PI of 6). I currently
       lead, as PI and coordinator, the EGOK-IA consortium (Basque Government, ELKARTEK programme, 2026–2027), and I
       participate with EHU in the Horizon Europe MSCA Staff Exchanges network MOST-PINN (2026–2030) on physics-informed neural networks.
       I completed research stays in Finland and the USA. I am one of the 60 members of the
@@ -105,7 +105,7 @@ summary:
       multimedia services) and, since 2017, external lecturer in the Master in Advanced Data Analytics of the University of Málaga, rated
       best lecturer by students in all six editions. I have led the development of a proposed official Master’s degree in AI, approved
       by EHU and pending final approval. Supervision: 20 PhD theses (19 defended, one awaiting defence; 2 Extraordinary PhD Awards), 10
-      ongoing, and more than 45 BSc/MSc theses.
+      ongoing (plus 3 advised externally at BOKU), and more than 45 BSc/MSc theses.
   - heading: Service to the community.
     text: >-
       Area Editor of _Information Fusion_ and Associate Editor of _Swarm and Evolutionary Computation_, _Cognitive Computation_ and _IEEE
@@ -181,7 +181,7 @@ conferences:
 
 projects:
   note: >-
-    Overall: 95 research projects (59 national/regional, 36 international), 20 of them as PI (16 and 4, respectively). Most relevant
+    Overall: 96 research projects (59 national/regional, 37 international), 20 of them as PI (16 and 4, respectively). Most relevant
     ones (status: all funded):
   items:
     - >-
