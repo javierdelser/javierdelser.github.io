@@ -114,7 +114,7 @@ def build_html(cv):
     parts.append(
         "<h2>Research output (summary)</h2><ul>"
         "<li>240 JCR journal articles, 229 conference contributions, 8+ book chapters and 6 edited books.</li>"
-        "<li>59 national and 37 international research projects (leading 16 and 4), 23 contracts with companies (leading 6).</li>"
+        "<li>59 national and 38 international research projects (leading 16 and 4), 23 contracts with companies (leading 6).</li>"
         "<li>Co-inventor of 11 patents and 3 IP assets transferred to industry.</li>"
         "<li>20 PhD theses supervised (19 defended, one awaiting defence; 2 Extraordinary PhD Awards) and more than 45 BSc/MSc theses; external advisor of 3 doctoral students at BOKU University (Vienna).</li>"
         "</ul>"
